@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English &middot; Hindi Language Tutor</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0f1220;
+    --surface: #1a1f33;
+    --surface-2: #232a45;
+    --border: #2e3760;
+    --text: #e8ecff;
+    --muted: #9aa3c7;
+    --accent: #6c7bff;
+    --accent-2: #45e3a0;
+    --danger: #ff6b8a;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 16px;
+  }
+
+  header { text-align: center; margin-bottom: 28px; }
+  header h1 { font-size: 28px; letter-spacing: 0.5px; }
+  header h1 .hi { color: var(--accent-2); }
+  header p { color: var(--muted); margin-top: 8px; font-size: 15px; }
+
+  .tabs { display: flex; gap: 10px; margin-bottom: 24px; flex-wrap: wrap; justify-content: center; }
+  .tab {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all .15s ease;
+  }
+  .tab:hover { border-color: var(--accent); color: var(--text); }
+  .tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    width: 100%;
+    max-width: 560px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* ---- Flashcard ---- */
+  .flashcard {
+    perspective: 1000px;
+    margin: 0 auto 24px;
+    width: 100%;
+    max-width: 480px;
+  }
+  .flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    transform-style: preserve-3d;
+    transition: transform .5s ease;
+  }
+  .flashcard-inner.flipped { transform: rotateY(180deg); }
+  .flashcard-face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+  }
+  .flashcard-face.back { transform: rotateY(180deg); }
+  .flashcard-word { font-size: 34px; font-weight: 700; }
+  .flashcard-hint { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .flashcard-extra { color: var(--accent-2); font-size: 16px; margin-top: 6px; }
+
+  .card-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .card-actions button { margin: 0; }
+  .counter { text-align: center; color: var(--muted); font-size: 14px; margin-top: 16px; }
+
+  /* ---- Quiz ---- */
+  .quiz-question { font-size: 22px; text-align: center; margin-bottom: 6px; font-weight: 600; }
+  .quiz-sub { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+  .options { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  .option {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    text-align: left;
+    transition: all .12s ease;
+  }
+  .option:hover { border-color: var(--accent); }
+  .option.correct { background: var(--accent-2); border-color: var(--accent-2); color: #063; }
+  .option.wrong { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .option:disabled { cursor: default; opacity: 1; }
+
+  .score-bar { height: 8px; background: var(--surface-2); border-radius: 8px; overflow: hidden; margin: 20px 0 8px; }
+  .score-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width .3s ease; }
+
+  /* ---- Glossary ---- */
+  .search-wrap { margin-bottom: 18px; }
+  .search-wrap input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 15px;
+    outline: none;
+  }
+  .search-wrap input:focus { border-color: var(--accent); }
+  .glossary { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .glossary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 12px 16px;
+    border-radius: 10px;
+  }
+  .glossary-en { font-weight: 600; font-size: 16px; }
+  .glossary-hi { color: var(--accent-2); font-size: 16px; }
+  .glossary-trans { color: var(--muted); font-size: 13px; margin-top: 2px; }
+
+  button {
+    background: var(--accent);
+    border: none;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter .15s ease;
+  }
+  button:hover { filter: brightness(1.1); }
+  button.secondary { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); }
+  button.ghost { background: transparent; border: 1px solid var(--border); color: var(--muted); }
+
+  .result { text-align: center; }
+  .result h2 { font-size: 26px; margin-bottom: 8px; }
+  .result .score-num { font-size: 48px; font-weight: 800; color: var(--accent-2); margin: 16px 0; }
+  .result p { color: var(--muted); margin-bottom: 20px; }
+
+  @media (max-width: 480px) {
+    header h1 { font-size: 22px; }
+    .flashcard-word { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>English <span class="hi">&middot;</span> हिंदी Language Tutor</h1>
+  <p>Learn 20 essential vocabulary words</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-view="flashcards">Flashcards</button>
+  <button class="tab" data-view="quiz">Quiz</button>
+  <button class="tab" data-view="glossary">Glossary</button>
+</div>
+
+<!-- FLASHCARDS -->
+<section id="view-flashcards" class="view card active">
+  <div class="flashcard">
+    <div class="flashcard-inner" id="flashcardInner">
+      <div class="flashcard-face front">
+        <div class="flashcard-word" id="fcWord">Hello</div>
+        <div class="flashcard-hint">Click to reveal</div>
+      </div>
+      <div class="flashcard-face back">
+        <div class="flashcard-word" id="fcHi">नमस्ते</div>
+        <div class="flashcard-extra" id="fcTrans">(namaste)</div>
+      </div>
+    </div>
+  </div>
+  <div class="card-actions">
+    <button id="prevBtn" class="secondary">&larr; Prev</button>
+    <button id="flipBtn">Flip</button>
+    <button id="nextBtn">Next &rarr;</button>
+  </div>
+  <div class="counter" id="fcCounter">1 / 20</div>
+</section>
+
+<!-- QUIZ -->
+<section id="view-quiz" class="view card">
+  <div id="quizStart">
+    <h2 style="text-align:center; margin-bottom:10px;">Multiple Choice Quiz</h2>
+    <p style="text-align:center; color:var(--muted); margin-bottom:22px;">20 questions &mdash; pick the correct Hindi translation.</p>
+    <div style="display:flex; justify-content:center;">
+      <button id="startQuizBtn">Start Quiz</button>
+    </div>
+  </div>
+  <div id="quizActive" style="display:none;">
+    <div class="quiz-question" id="qWord"></div>
+    <div class="quiz-sub" id="qSub">Choose the Hindi translation</div>
+    <div class="options" id="qOptions"></div>
+    <div class="score-bar"><div class="score-fill" id="scoreFill"></div></div>
+    <div class="counter" id="qCounter"></div>
+  </div>
+  <div id="quizResult" style="display:none;" class="result">
+    <h2>Quiz Complete!</h2>
+    <div class="score-num" id="resultScore"></div>
+    <p id="resultMsg"></p>
+    <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+      <button id="retryQuizBtn">Try Again</button>
+    </div>
+  </div>
+</section>
+
+<!-- GLOSSARY -->
+<section id="view-glossary" class="view card">
+  <div class="search-wrap">
+    <input type="text" id="searchInput" placeholder="Search words...">
+  </div>
+  <div class="glossary" id="glossaryList"></div>
+</section>
+
+<script>
+  const VOCABULARY = [
+    { en: "Hello",          hi: "नमस्ते",  trans: "namaste" },
+    { en: "Goodbye",        hi: "अलविदा",  trans: "alvida" },
+    { en: "Thank you",      hi: "धन्यवाद", trans: "dhanyavaad" },
+    { en: "Please",         hi: "कृपया",    trans: "kripya" },
+    { en: "Yes",            hi: "हाँ",       trans: "haan" },
+    { en: "No",             hi: "नहीं",     trans: "nahin" },
+    { en: "Water",          hi: "पानी",     trans: "paani" },
+    { en: "Food",           hi: "खाना",     trans: "khaana" },
+    { en: "House",          hi: "घर",       trans: "ghar" },
+    { en: "School",         hi: "विद्यालय", trans: "vidyalaya" },
+    { en: "Friend",         hi: "दोस्त",    trans: "dost" },
+    { en: "Mother",         hi: "माँ",      trans: "maan" },
+    { en: "Father",         hi: "पिता",     trans: "pita" },
+    { en: "Morning",        hi: "सुबह",     trans: "subah" },
+    { en: "Night",          hi: "रात",      trans: "raat" },
+    { en: "Book",           hi: "किताब",    trans: "kitaab" },
+    { en: "Love",           hi: "प्यार",    trans: "pyaar" },
+    { en: "Sun",            hi: "सूरज",     trans: "sooraj" },
+    { en: "Money",          hi: "पैसा",     trans: "paisa" },
+    { en: "Happy",          hi: "खुश",      trans: "khush" }
+  ];
+
+  const $ = (id) => document.getElementById(id);
+
+  /* ---- Tabs ---- */
+  document.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      tab.classList.add('active');
+      $(`view-${tab.dataset.view}`).classList.add('active');
+      if (tab.dataset.view === 'glossary') renderGlossary();
+    });
+  });
+
+  /* ---- Flashcards ---- */
+  let fcIndex = 0;
+  function renderFlashcard() {
+    const item = VOCABULARY[fcIndex];
+    $('fcWord').textContent = item.en;
+    $('fcHi').textContent = item.hi;
+    $('fcTrans').textContent = `(${item.trans})`;
+    $('fcCounter').textContent = `${fcIndex + 1} / ${VOCABULARY.length}`;
+    $('flashcardInner').classList.remove('flipped');
+  }
+  $('flipBtn').addEventListener('click', () => $('flashcardInner').classList.toggle('flipped'));
+  $('flashcardInner').addEventListener('click', () => $('flashcardInner').classList.toggle('flipped'));
+  $('prevBtn').addEventListener('click', () => {
+    fcIndex = (fcIndex - 1 + VOCABULARY.length) % VOCABULARY.length;
+    renderFlashcard();
+  });
+  $('nextBtn').addEventListener('click', () => {
+    fcIndex = (fcIndex + 1) % VOCABULARY.length;
+    renderFlashcard();
+  });
+  renderFlashcard();
+
+  /* ---- Quiz ---- */
+  let quizQuestions = [], quizIndex = 0, quizScore = 0;
+  let answered = false;
+
+  function shuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function startQuiz() {
+    quizQuestions = shuffle([...VOCABULARY]);
+    quizIndex = 0;
+    quizScore = 0;
+    answered = false;
+    $('quizStart').style.display = 'none';
+    $('quizResult').style.display = 'none';
+    $('quizActive').style.display = 'block';
+    updateScoreBar();
+    showQuestion();
+  }
+
+  function showQuestion() {
+    answered = false;
+    const item = quizQuestions[quizIndex];
+    $('qWord').textContent = item.en;
+    $('qSub').textContent = `Choose the Hindi translation (${quizIndex + 1} of ${quizQuestions.length})`;
+    $('qCounter').textContent = `Score: ${quizScore}`;
+
+    const options = shuffle([item, ...pickDistractors(item)]);
+    const optsEl = $('qOptions');
+    optsEl.innerHTML = '';
+    options.forEach(opt => {
+      const b = document.createElement('button');
+      b.className = 'option';
+      b.textContent = opt.hi;
+      b.addEventListener('click', () => answer(opt, item, b));
+      optsEl.appendChild(b);
+    });
+  }
+
+  function pickDistractors(correct) {
+    const others = VOCABULARY.filter(v => v.en !== correct.en);
+    return shuffle(others).slice(0, 3);
+  }
+
+  function answer(selected, correct, btnEl) {
+    if (answered) return;
+    answered = true;
+    if (selected.en === correct.en) {
+      btnEl.classList.add('correct');
+      quizScore++;
+    } else {
+      btnEl.classList.add('wrong');
+      document.querySelectorAll('#qOptions .option').forEach(b => {
+        if (b.textContent === correct.hi) b.classList.add('correct');
+      });
+    }
+    updateScoreBar();
+    setTimeout(() => {
+      quizIndex++;
+      if (quizIndex < quizQuestions.length) {
+        showQuestion();
+      } else {
+        endQuiz();
+      }
+    }, 900);
+  }
+
+  function updateScoreBar() {
+    $('scoreFill').style.width = `${(quizScore / quizQuestions.length) * 100}%`;
+  }
+
+  function endQuiz() {
+    $('quizActive').style.display = 'none';
+    $('quizResult').style.display = 'block';
+    $('resultScore').textContent = `${quizScore} / ${quizQuestions.length}`;
+    const pct = Math.round((quizScore / quizQuestions.length) * 100);
+    $('resultMsg').textContent = pct >= 90 ? "Excellent! You've mastered these words." :
+                                 pct >= 70 ? "Great job! Keep practicing." :
+                                 pct >= 50 ? "Not bad. Review the glossary and try again." :
+                                             "Keep studying — you'll get there!";
+  }
+
+  $('startQuizBtn').addEventListener('click', startQuiz);
+  $('retryQuizBtn').addEventListener('click', startQuiz);
+
+  /* ---- Glossary ---- */
+  function renderGlossary(filter = '') {
+    const list = $('glossaryList');
+    list.innerHTML = '';
+    const items = VOCABULARY.filter(v =>
+      v.en.toLowerCase().includes(filter.toLowerCase()) ||
+      v.hi.includes(filter) ||
+      v.trans.toLowerCase().includes(filter.toLowerCase())
+    );
+    items.forEach(v => {
+      const div = document.createElement('div');
+      div.className = 'glossary-item';
+      const en = document.createElement('div');
+      en.className = 'glossary-en';
+      en.textContent = v.en;
+      const hiCol = document.createElement('div');
+      hiCol.style.textAlign = 'right';
+      const hi = document.createElement('div');
+      hi.className = 'glossary-hi';
+      hi.textContent = v.hi;
+      const trans = document.createElement('div');
+      trans.className = 'glossary-trans';
+      trans.textContent = `(${v.trans})`;
+      hiCol.appendChild(hi);
+      hiCol.appendChild(trans);
+      div.appendChild(en);
+      div.appendChild(hiCol);
+      list.appendChild(div);
+    });
+  }
+  $('searchInput').addEventListener('input', e => renderGlossary(e.target.value));
+</script>
+
+</body>
+</html>
