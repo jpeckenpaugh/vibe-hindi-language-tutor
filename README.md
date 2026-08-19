@@ -39,7 +39,9 @@ pkill -f "http.server 8181"
 ## Project Structure
 
 ```
-index.html   The entire application (structure, styles, and logic)
+index.html   Page markup / structure
+styles.css   All styles and responsive layout
+app.js       Application logic (lessons data, quiz, dashboard, progress)
 run.sh       Starts the local dev server on port 8181
 ```
 
