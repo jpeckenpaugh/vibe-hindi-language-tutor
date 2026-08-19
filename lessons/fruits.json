@@ -1,0 +1,26 @@
+{
+  "id": "fruits",
+  "title": "Fruits & Vegetables",
+  "items": [
+    { "en": "Apple", "hi": "सेब", "trans": "seb" },
+    { "en": "Banana", "hi": "केला", "trans": "kela" },
+    { "en": "Mango", "hi": "आम", "trans": "aam" },
+    { "en": "Grapes", "hi": "अंगूर", "trans": "angoor" },
+    { "en": "Orange", "hi": "संतरा", "trans": "santara" },
+    { "en": "Pomegranate", "hi": "अनार", "trans": "anaar" },
+    { "en": "Watermelon", "hi": "तरबूज", "trans": "tarbuj" },
+    { "en": "Papaya", "hi": "पपीता", "trans": "papita" },
+    { "en": "Guava", "hi": "अमरूद", "trans": "amrud" },
+    { "en": "Lemon", "hi": "नींबू", "trans": "nimbu" },
+    { "en": "Potato", "hi": "आलू", "trans": "aalu" },
+    { "en": "Tomato", "hi": "टमाटर", "trans": "tamatar" },
+    { "en": "Onion", "hi": "प्याज़", "trans": "pyaaz" },
+    { "en": "Carrot", "hi": "गाजर", "trans": "gajar" },
+    { "en": "Pea", "hi": "मटर", "trans": "matar" },
+    { "en": "Cauliflower", "hi": "फूलगोभी", "trans": "phoolgobhi" },
+    { "en": "Cabbage", "hi": "पत्ता गोभी", "trans": "patta gobhi" },
+    { "en": "Spinach", "hi": "पालक", "trans": "paalak" },
+    { "en": "Cucumber", "hi": "खीरा", "trans": "kheera" },
+    { "en": "Chili", "hi": "मिर्च", "trans": "mirch" }
+  ]
+}

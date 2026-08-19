@@ -1,0 +1,26 @@
+{
+  "id": "fruits",
+  "title": "Fruits & Vegetables",
+  "items": [
+    { "en": "Apple", "kn": "ಸೇಬು", "trans": "sebu" },
+    { "en": "Banana", "kn": "ಬಾಳೆಹಣ್ಣು", "trans": "baalehannu" },
+    { "en": "Mango", "kn": "ಮಾವಿನಹಣ್ಣು", "trans": "maavinahannu" },
+    { "en": "Grapes", "kn": "ದ್ರಾಕ್ಷಿ", "trans": "draakshi" },
+    { "en": "Orange", "kn": "ಕಿತ್ತಳೆ", "trans": "kittale" },
+    { "en": "Pomegranate", "kn": "ದಾಳಿಂಬೆ", "trans": "daalimbe" },
+    { "en": "Watermelon", "kn": "ಕಲ್ಲಂಗಡಿ", "trans": "kallangadi" },
+    { "en": "Papaya", "kn": "ಪಪ್ಪಾಯಿ", "trans": "pappaayi" },
+    { "en": "Guava", "kn": "ಪೇರಳೆ", "trans": "perale" },
+    { "en": "Lemon", "kn": "ನಿಂಬೆ", "trans": "nimbe" },
+    { "en": "Potato", "kn": "ಆಲೂಗಡ್ಡೆ", "trans": "aaloogadde" },
+    { "en": "Tomato", "kn": "ಟೊಮೆಟೊ", "trans": "tometo" },
+    { "en": "Onion", "kn": "ಈರುಳ್ಳಿ", "trans": "eerulli" },
+    { "en": "Carrot", "kn": "ಕ್ಯಾರೆಟ್", "trans": "kyaret" },
+    { "en": "Pea", "kn": "ಬಟಾಣಿ", "trans": "bataani" },
+    { "en": "Cauliflower", "kn": "ಹೂಕೋಸು", "trans": "hookosu" },
+    { "en": "Cabbage", "kn": "ಎಲೆಕೋಸು", "trans": "elekosu" },
+    { "en": "Spinach", "kn": "ಸೊಪ್ಪು", "trans": "soppu" },
+    { "en": "Cucumber", "kn": "ಸೌತೆಕಾಯಿ", "trans": "sauthekaayi" },
+    { "en": "Chili", "kn": "ಮೆಣಸಿನಕಾಯಿ", "trans": "menasinakaayi" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "household",
+  "title": "Household Items",
+  "items": [
+    { "en": "Door", "hi": "दरवाज़ा", "trans": "darvaaza" },
+    { "en": "Window", "hi": "खिड़की", "trans": "khidki" },
+    { "en": "Room", "hi": "कमरा", "trans": "kamra" },
+    { "en": "Kitchen", "hi": "रसोई", "trans": "rasoi" },
+    { "en": "Bathroom", "hi": "शौचालय", "trans": "shauchalay" },
+    { "en": "Bed", "hi": "बिस्तर", "trans": "bistar" },
+    { "en": "Chair", "hi": "कुर्सी", "trans": "kursi" },
+    { "en": "Table", "hi": "मेज़", "trans": "mez" },
+    { "en": "Sofa", "hi": "सोफ़ा", "trans": "sofa" },
+    { "en": "Cup", "hi": "प्याला", "trans": "pyaala" },
+    { "en": "Glass", "hi": "गिलास", "trans": "gilaas" },
+    { "en": "Plate", "hi": "थाली", "trans": "thaali" },
+    { "en": "Spoon", "hi": "चम्मच", "trans": "chammach" },
+    { "en": "Knife", "hi": "चाकू", "trans": "chaaku" },
+    { "en": "Fork", "hi": "काँटा", "trans": "kaanta" },
+    { "en": "Lamp", "hi": "दीया", "trans": "diya" },
+    { "en": "Clock", "hi": "घड़ी", "trans": "ghadi" },
+    { "en": "Mirror", "hi": "दर्पण", "trans": "darpan" },
+    { "en": "Soap", "hi": "साबुन", "trans": "saabun" },
+    { "en": "Key", "hi": "चाबी", "trans": "chaabi" }
+  ]
+}

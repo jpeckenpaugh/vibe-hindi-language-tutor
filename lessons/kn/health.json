@@ -1,0 +1,26 @@
+{
+  "id": "health",
+  "title": "Health & Illness",
+  "items": [
+    { "en": "Doctor", "kn": "ವೈದ್ಯ", "trans": "vaidya" },
+    { "en": "Medicine", "kn": "ಔಷಧಿ", "trans": "aushadhi" },
+    { "en": "Pain", "kn": "ನೋವು", "trans": "novu" },
+    { "en": "Fever", "kn": "ಜ್ವರ", "trans": "jvara" },
+    { "en": "Headache", "kn": "ತಲೆನೋವು", "trans": "talenovu" },
+    { "en": "Cold", "kn": "ಶೀತ", "trans": "sheeta" },
+    { "en": "Cough", "kn": "ಕೆಮ್ಮು", "trans": "kemmu" },
+    { "en": "Injection", "kn": "ಚುಚ್ಚುಮದ್ದು", "trans": "chuchchumaddu" },
+    { "en": "Hospital", "kn": "ಆಸ್ಪತ್ರೆ", "trans": "aaspathre" },
+    { "en": "Wound", "kn": "ಗಾಯ", "trans": "gaaya" },
+    { "en": "Bandage", "kn": "ಬ್ಯಾಂಡೇಜ್", "trans": "byandej" },
+    { "en": "Sick", "kn": "ಅನಾರೋಗ್ಯ", "trans": "anaarogya" },
+    { "en": "Healthy", "kn": "ಆರೋಗ್ಯಕರ", "trans": "aarogyakara" },
+    { "en": "Rest", "kn": "ವಿಶ್ರಾಂತಿ", "trans": "vishraanthi" },
+    { "en": "Weak", "kn": "ದುರ್ಬಲ", "trans": "durbala" },
+    { "en": "Nurse", "kn": "ನರ್ಸ್", "trans": "nars" },
+    { "en": "Stomach ache", "kn": "ಹೊಟ್ಟೆ ನೋವು", "trans": "hotte novu" },
+    { "en": "Fracture", "kn": "ಮುರಿತ", "trans": "murita" },
+    { "en": "Pulse", "kn": "ನಾಡಿ", "trans": "naadi" },
+    { "en": "Thermometer", "kn": "ಥರ್ಮಾಮೀಟರ್", "trans": "tharmameetar" }
+  ]
+}

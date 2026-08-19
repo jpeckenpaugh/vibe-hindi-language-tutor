@@ -1,0 +1,26 @@
+{
+  "id": "basics",
+  "title": "Greetings & Basics",
+  "items": [
+    { "en": "Hello", "hi": "नमस्ते", "trans": "namaste" },
+    { "en": "Goodbye", "hi": "अलविदा", "trans": "alvida" },
+    { "en": "Thank you", "hi": "धन्यवाद", "trans": "dhanyavaad" },
+    { "en": "Please", "hi": "कृपया", "trans": "kripya" },
+    { "en": "Yes", "hi": "हाँ", "trans": "haan" },
+    { "en": "No", "hi": "नहीं", "trans": "nahin" },
+    { "en": "Water", "hi": "पानी", "trans": "paani" },
+    { "en": "Food", "hi": "खाना", "trans": "khaana" },
+    { "en": "House", "hi": "घर", "trans": "ghar" },
+    { "en": "School", "hi": "विद्यालय", "trans": "vidyalaya" },
+    { "en": "Friend", "hi": "दोस्त", "trans": "dost" },
+    { "en": "Mother", "hi": "माँ", "trans": "maan" },
+    { "en": "Father", "hi": "पिता", "trans": "pita" },
+    { "en": "Morning", "hi": "सुबह", "trans": "subah" },
+    { "en": "Night", "hi": "रात", "trans": "raat" },
+    { "en": "Book", "hi": "किताब", "trans": "kitaab" },
+    { "en": "Love", "hi": "प्यार", "trans": "pyaar" },
+    { "en": "Sun", "hi": "सूरज", "trans": "sooraj" },
+    { "en": "Money", "hi": "पैसा", "trans": "paisa" },
+    { "en": "Happy", "hi": "खुश", "trans": "khush" }
+  ]
+}

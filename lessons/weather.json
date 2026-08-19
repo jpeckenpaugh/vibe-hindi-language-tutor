@@ -1,0 +1,26 @@
+{
+  "id": "weather",
+  "title": "Nature & Weather",
+  "items": [
+    { "en": "Rain", "hi": "बारिश", "trans": "baarish" },
+    { "en": "Cloud", "hi": "बादल", "trans": "baadal" },
+    { "en": "Wind", "hi": "हवा", "trans": "hawa" },
+    { "en": "Sky", "hi": "आसमान", "trans": "aasmaan" },
+    { "en": "Star", "hi": "तारा", "trans": "taara" },
+    { "en": "Moon", "hi": "चाँद", "trans": "chaand" },
+    { "en": "Earth", "hi": "पृथ्वी", "trans": "prithvi" },
+    { "en": "Fire", "hi": "आग", "trans": "aag" },
+    { "en": "Water", "hi": "पानी", "trans": "paani" },
+    { "en": "River", "hi": "नदी", "trans": "nadi" },
+    { "en": "Sea", "hi": "समुद्र", "trans": "samudra" },
+    { "en": "Mountain", "hi": "पहाड़", "trans": "pahaad" },
+    { "en": "Tree", "hi": "पेड़", "trans": "ped" },
+    { "en": "Flower", "hi": "फूल", "trans": "phool" },
+    { "en": "Leaf", "hi": "पत्ता", "trans": "patta" },
+    { "en": "Stone", "hi": "पत्थर", "trans": "patthar" },
+    { "en": "Sand", "hi": "रेत", "trans": "ret" },
+    { "en": "Storm", "hi": "तूफ़ान", "trans": "toofaan" },
+    { "en": "Snow", "hi": "बर्फ़", "trans": "barf" },
+    { "en": "Heat", "hi": "गर्मी", "trans": "garmi" }
+  ]
+}

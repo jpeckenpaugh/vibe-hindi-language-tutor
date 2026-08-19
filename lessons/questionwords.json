@@ -1,0 +1,26 @@
+{
+  "id": "questionwords",
+  "title": "Question Words",
+  "items": [
+    { "en": "Who", "hi": "कौन", "trans": "kaun" },
+    { "en": "What", "hi": "क्या", "trans": "kya" },
+    { "en": "Where", "hi": "कहाँ", "trans": "kahan" },
+    { "en": "When", "hi": "कब", "trans": "kab" },
+    { "en": "Why", "hi": "क्यों", "trans": "kyon" },
+    { "en": "How", "hi": "कैसे", "trans": "kaise" },
+    { "en": "Which", "hi": "कौन सा", "trans": "kaun sa" },
+    { "en": "How much", "hi": "कितना", "trans": "kitna" },
+    { "en": "How many", "hi": "कितने", "trans": "kitne" },
+    { "en": "Whose", "hi": "किसका", "trans": "kiska" },
+    { "en": "Whom", "hi": "किसे", "trans": "kise" },
+    { "en": "How old", "hi": "कितने साल का", "trans": "kitne saal ka" },
+    { "en": "How long", "hi": "कितनी देर", "trans": "kitni der" },
+    { "en": "How often", "hi": "कितनी बार", "trans": "kitni baar" },
+    { "en": "Why not", "hi": "क्यों नहीं", "trans": "kyon nahin" },
+    { "en": "What kind", "hi": "किस तरह का", "trans": "kis tarah ka" },
+    { "en": "What time", "hi": "किस समय", "trans": "kis samay" },
+    { "en": "Who all", "hi": "कौन-कौन", "trans": "kaun-kaun" },
+    { "en": "How far", "hi": "कितनी दूर", "trans": "kitni door" },
+    { "en": "Is it", "hi": "क्या यह", "trans": "kya yah" }
+  ]
+}

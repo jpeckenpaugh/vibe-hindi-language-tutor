@@ -1,0 +1,26 @@
+{
+  "id": "shopping",
+  "title": "Shopping",
+  "items": [
+    { "en": "Price", "hi": "कीमत", "trans": "keemat" },
+    { "en": "Cheap", "hi": "सस्ता", "trans": "sasta" },
+    { "en": "Expensive", "hi": "महँगा", "trans": "mehenga" },
+    { "en": "Shop", "hi": "दुकान", "trans": "dukaan" },
+    { "en": "To buy", "hi": "खरीदना", "trans": "khareedna" },
+    { "en": "To sell", "hi": "बेचना", "trans": "bechna" },
+    { "en": "Money", "hi": "पैसा", "trans": "paisa" },
+    { "en": "Rupee", "hi": "रुपया", "trans": "rupaya" },
+    { "en": "Change", "hi": "छुट्टा", "trans": "chhutta" },
+    { "en": "Bill", "hi": "बिल", "trans": "bill" },
+    { "en": "Discount", "hi": "छूट", "trans": "chhoot" },
+    { "en": "Bargain", "hi": "मोल-भाव", "trans": "mol-bhaav" },
+    { "en": "Bag", "hi": "थैला", "trans": "thaila" },
+    { "en": "Basket", "hi": "टोकरी", "trans": "tokri" },
+    { "en": "Grocery", "hi": "किराना", "trans": "kiraana" },
+    { "en": "Vegetable market", "hi": "सब्ज़ी मंडी", "trans": "sabzi mandi" },
+    { "en": "Size", "hi": "साइज़", "trans": "saiz" },
+    { "en": "Color", "hi": "रंग", "trans": "rang" },
+    { "en": "Customer", "hi": "ग्राहक", "trans": "graahak" },
+    { "en": "Receipt", "hi": "रसीद", "trans": "raseed" }
+  ]
+}

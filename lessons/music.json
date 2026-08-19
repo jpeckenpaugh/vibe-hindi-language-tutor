@@ -1,0 +1,26 @@
+{
+  "id": "music",
+  "title": "Music & Arts",
+  "items": [
+    { "en": "Song", "hi": "गाना", "trans": "gaana" },
+    { "en": "Singer", "hi": "गायक", "trans": "gaayak" },
+    { "en": "Dance", "hi": "नृत्य", "trans": "nritya" },
+    { "en": "Dancer", "hi": "नर्तक", "trans": "nartak" },
+    { "en": "Tabla", "hi": "तबला", "trans": "tabla" },
+    { "en": "Sitar", "hi": "सितार", "trans": "sitaar" },
+    { "en": "Harmonium", "hi": "हारमोनियम", "trans": "harmonium" },
+    { "en": "Violin", "hi": "वायलिन", "trans": "violin" },
+    { "en": "Drum", "hi": "ढोल", "trans": "dhol" },
+    { "en": "Flute", "hi": "बाँसुरी", "trans": "bansuri" },
+    { "en": "Melody", "hi": "राग", "trans": "raag" },
+    { "en": "Rhythm", "hi": "ताल", "trans": "taal" },
+    { "en": "Lyrics", "hi": "बोल", "trans": "bol" },
+    { "en": "Paint", "hi": "रंग", "trans": "rang" },
+    { "en": "Brush", "hi": "तूलिका", "trans": "toolika" },
+    { "en": "Picture", "hi": "चित्र", "trans": "chitra" },
+    { "en": "Pottery", "hi": "मिट्टी के बर्तन", "trans": "mitti ke bartan" },
+    { "en": "Sculpture", "hi": "मूर्ति", "trans": "moorti" },
+    { "en": "Art", "hi": "कला", "trans": "kala" },
+    { "en": "Performance", "hi": "प्रदर्शन", "trans": "pradarshan" }
+  ]
+}

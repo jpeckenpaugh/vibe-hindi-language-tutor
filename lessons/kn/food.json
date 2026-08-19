@@ -1,0 +1,26 @@
+{
+  "id": "food",
+  "title": "Food & Drink",
+  "items": [
+    { "en": "Apple", "kn": "ಸೇಬು", "trans": "sebu" },
+    { "en": "Bread", "kn": "ರೊಟ್ಟಿ", "trans": "rotti" },
+    { "en": "Milk", "kn": "ಹಾಲು", "trans": "haalu" },
+    { "en": "Tea", "kn": "ಚಹಾ", "trans": "chaha" },
+    { "en": "Rice", "kn": "ಅಕ್ಕಿ", "trans": "akki" },
+    { "en": "Sugar", "kn": "ಸಕ್ಕರೆ", "trans": "sakkare" },
+    { "en": "Salt", "kn": "ಉಪ್ಪು", "trans": "uppu" },
+    { "en": "Egg", "kn": "ಮೊಟ್ಟೆ", "trans": "motte" },
+    { "en": "Meat", "kn": "ಮಾಂಸ", "trans": "maamsa" },
+    { "en": "Fruit", "kn": "ಹಣ್ಣು", "trans": "hannu" },
+    { "en": "Vegetable", "kn": "ತರಕಾರಿ", "trans": "tarakaari" },
+    { "en": "Breakfast", "kn": "ಉಪಹಾರ", "trans": "upahaara" },
+    { "en": "Lunch", "kn": "ಊಟ", "trans": "oota" },
+    { "en": "Dinner", "kn": "ರಾತ್ರಿ ಊಟ", "trans": "raatri oota" },
+    { "en": "Sweet", "kn": "ಸಿಹಿ", "trans": "sihi" },
+    { "en": "Spicy", "kn": "ಖಾರ", "trans": "khaara" },
+    { "en": "Hungry", "kn": "ಹಸಿವು", "trans": "hasivu" },
+    { "en": "Thirsty", "kn": "ದಾಹ", "trans": "daaha" },
+    { "en": "Coffee", "kn": "ಕಾಫಿ", "trans": "kaafi" },
+    { "en": "Restaurant", "kn": "ಹೋಟೆಲ್", "trans": "hotel" }
+  ]
+}

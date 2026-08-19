@@ -1,0 +1,26 @@
+{
+  "id": "phrases",
+  "title": "Common Phrases",
+  "items": [
+    { "en": "How are you?", "kn": "ನೀವು ಹೇಗಿದ್ದೀರಿ?", "trans": "neevu heggiddira?" },
+    { "en": "I am fine", "kn": "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ", "trans": "naanu chennagiddene" },
+    { "en": "What is your name?", "kn": "ನಿಮ್ಮ ಹೆಸರೇನು?", "trans": "nimma hesarenu?" },
+    { "en": "My name is ...", "kn": "ನನ್ನ ಹೆಸರು ...", "trans": "nanna hesaru ..." },
+    { "en": "Nice to meet you", "kn": "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು", "trans": "nimmannu bheetiyaagi santhoshavaayitu" },
+    { "en": "Where are you from?", "kn": "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?", "trans": "neevu ellinda bandiddira?" },
+    { "en": "I do not understand", "kn": "ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ", "trans": "nanage arthavaagalilla" },
+    { "en": "Please speak slowly", "kn": "ದಯವಿಟ್ಟು ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ", "trans": "dayavittu nidhaanavaagi maathanaadi" },
+    { "en": "Can you help me?", "kn": "ನೀವು ನನಗೆ ಸಹಾಯ ಮಾಡಬಹುದೇ?", "trans": "neevu nanage sahaaya maadabahude?" },
+    { "en": "I am sorry", "kn": "ಕ್ಷಮಿಸಿ", "trans": "kshamisi" },
+    { "en": "Excuse me", "kn": "ಕ್ಷಮಿಸಿ", "trans": "kshamisi" },
+    { "en": "Good morning", "kn": "ಶುಭೋದಯ", "trans": "shubhodaya" },
+    { "en": "Good night", "kn": "ಶುಭ ರಾತ್ರಿ", "trans": "shubha raatri" },
+    { "en": "See you later", "kn": "ಮತ್ತೆ ಸಿಗೋಣ", "trans": "matte sigona" },
+    { "en": "How much is it?", "kn": "ಇದು ಎಷ್ಟು?", "trans": "idu eshtu?" },
+    { "en": "I am hungry", "kn": "ನನಗೆ ಹಸಿವಾಗಿದೆ", "trans": "nanage hasivaagide" },
+    { "en": "I am thirsty", "kn": "ನನಗೆ ಬಾಯಾರಿಕೆಯಾಗಿದೆ", "trans": "nanage baayaarikeyaagide" },
+    { "en": "What time is it?", "kn": "ಈಗ ಎಷ್ಟು ಗಂಟೆ?", "trans": "eega eshtu gante?" },
+    { "en": "Come here", "kn": "ಇಲ್ಲಿ ಬನ್ನಿ", "trans": "illi banni" },
+    { "en": "Wait", "kn": "ಕಾಯಿರಿ", "trans": "kaayiri" }
+  ]
+}

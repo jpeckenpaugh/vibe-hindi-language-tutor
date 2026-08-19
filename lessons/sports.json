@@ -1,0 +1,26 @@
+{
+  "id": "sports",
+  "title": "Sports & Games",
+  "items": [
+    { "en": "Cricket", "hi": "क्रिकेट", "trans": "cricket" },
+    { "en": "Football", "hi": "फुटबॉल", "trans": "football" },
+    { "en": "Hockey", "hi": "हॉकी", "trans": "hockey" },
+    { "en": "Badminton", "hi": "बैडमिंटन", "trans": "badminton" },
+    { "en": "Chess", "hi": "शतरंज", "trans": "shatranj" },
+    { "en": "Kabaddi", "hi": "कबड्डी", "trans": "kabaddi" },
+    { "en": "Kho-kho", "hi": "खो-खो", "trans": "kho-kho" },
+    { "en": "Tennis", "hi": "टेनिस", "trans": "tennis" },
+    { "en": "Wrestling", "hi": "कुश्ती", "trans": "kushti" },
+    { "en": "Swimming", "hi": "तैराकी", "trans": "tairaaki" },
+    { "en": "Running", "hi": "दौड़", "trans": "daud" },
+    { "en": "Jump", "hi": "कूदना", "trans": "koodna" },
+    { "en": "Team", "hi": "टीम", "trans": "team" },
+    { "en": "Match", "hi": "मैच", "trans": "match" },
+    { "en": "Player", "hi": "खिलाड़ी", "trans": "khilaadi" },
+    { "en": "Ball", "hi": "गेंद", "trans": "gend" },
+    { "en": "Bat", "hi": "बल्ला", "trans": "balla" },
+    { "en": "Stadium", "hi": "स्टेडियम", "trans": "stadium" },
+    { "en": "Goal", "hi": "गोल", "trans": "goal" },
+    { "en": "Win", "hi": "जीत", "trans": "jeet" }
+  ]
+}

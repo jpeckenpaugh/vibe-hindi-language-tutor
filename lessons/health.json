@@ -1,0 +1,26 @@
+{
+  "id": "health",
+  "title": "Health & Illness",
+  "items": [
+    { "en": "Doctor", "hi": "डॉक्टर", "trans": "daktar" },
+    { "en": "Medicine", "hi": "दवा", "trans": "dava" },
+    { "en": "Pain", "hi": "दर्द", "trans": "dard" },
+    { "en": "Fever", "hi": "बुखार", "trans": "bukhaar" },
+    { "en": "Headache", "hi": "सिरदर्द", "trans": "sirdard" },
+    { "en": "Cold", "hi": "ज़ुकाम", "trans": "zukaam" },
+    { "en": "Cough", "hi": "खाँसी", "trans": "khaansi" },
+    { "en": "Injection", "hi": "टीका", "trans": "teeka" },
+    { "en": "Hospital", "hi": "अस्पताल", "trans": "aspataal" },
+    { "en": "Wound", "hi": "ज़ख़्म", "trans": "zakhm" },
+    { "en": "Bandage", "hi": "पट्टी", "trans": "patti" },
+    { "en": "Sick", "hi": "बीमार", "trans": "beemaar" },
+    { "en": "Healthy", "hi": "स्वस्थ", "trans": "swasth" },
+    { "en": "Rest", "hi": "आराम", "trans": "aaraam" },
+    { "en": "Weak", "hi": "कमज़ोर", "trans": "kamzor" },
+    { "en": "Nurse", "hi": "नर्स", "trans": "nurse" },
+    { "en": "Stomach ache", "hi": "पेट दर्द", "trans": "pet dard" },
+    { "en": "Fracture", "hi": "हड्डी टूटना", "trans": "haddi tootna" },
+    { "en": "Pulse", "hi": "नाड़ी", "trans": "naadi" },
+    { "en": "Thermometer", "hi": "थर्मामीटर", "trans": "thermometer" }
+  ]
+}

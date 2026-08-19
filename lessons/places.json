@@ -1,0 +1,26 @@
+{
+  "id": "places",
+  "title": "Places in Town",
+  "items": [
+    { "en": "Market", "hi": "बाज़ार", "trans": "bazaar" },
+    { "en": "Market square", "hi": "चौक", "trans": "chauk" },
+    { "en": "Hospital", "hi": "अस्पताल", "trans": "aspataal" },
+    { "en": "Station", "hi": "स्टेशन", "trans": "steshan" },
+    { "en": "Airport", "hi": "हवाई अड्डा", "trans": "hawaai adda" },
+    { "en": "Temple", "hi": "मंदिर", "trans": "mandir" },
+    { "en": "Mosque", "hi": "मस्जिद", "trans": "masjid" },
+    { "en": "Bank", "hi": "बैंक", "trans": "bank" },
+    { "en": "Post office", "hi": "डाकघर", "trans": "daakghar" },
+    { "en": "Park", "hi": "पार्क", "trans": "park" },
+    { "en": "Restaurant", "hi": "रेस्तराँ", "trans": "restraan" },
+    { "en": "Hotel", "hi": "होटल", "trans": "hotel" },
+    { "en": "Cinema", "hi": "सिनेमा", "trans": "sinema" },
+    { "en": "Library", "hi": "पुस्तकालय", "trans": "pustakaalay" },
+    { "en": "School", "hi": "विद्यालय", "trans": "vidyalaya" },
+    { "en": "College", "hi": "महाविद्यालय", "trans": "mahavidyalaya" },
+    { "en": "Street", "hi": "गली", "trans": "gali" },
+    { "en": "Bridge", "hi": "पुल", "trans": "pul" },
+    { "en": "Village", "hi": "गाँव", "trans": "gaon" },
+    { "en": "City", "hi": "शहर", "trans": "shahar" }
+  ]
+}

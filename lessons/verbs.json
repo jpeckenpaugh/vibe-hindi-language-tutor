@@ -1,0 +1,26 @@
+{
+  "id": "verbs",
+  "title": "Common Verbs",
+  "items": [
+    { "en": "To eat", "hi": "खाना", "trans": "khaana" },
+    { "en": "To drink", "hi": "पीना", "trans": "peena" },
+    { "en": "To go", "hi": "जाना", "trans": "jaana" },
+    { "en": "To come", "hi": "आना", "trans": "aana" },
+    { "en": "To sleep", "hi": "सोना", "trans": "sona" },
+    { "en": "To speak", "hi": "बोलना", "trans": "bolna" },
+    { "en": "To see", "hi": "देखना", "trans": "dekhna" },
+    { "en": "To hear", "hi": "सुनना", "trans": "sunna" },
+    { "en": "To read", "hi": "पढ़ना", "trans": "padhna" },
+    { "en": "To write", "hi": "लिखना", "trans": "likhna" },
+    { "en": "To buy", "hi": "खरीदना", "trans": "khareedna" },
+    { "en": "To sell", "hi": "बेचना", "trans": "bechna" },
+    { "en": "To give", "hi": "देना", "trans": "dena" },
+    { "en": "To take", "hi": "लेना", "trans": "lena" },
+    { "en": "To sit", "hi": "बैठना", "trans": "baithna" },
+    { "en": "To stand", "hi": "खड़ा होना", "trans": "khada hona" },
+    { "en": "To run", "hi": "दौड़ना", "trans": "daudna" },
+    { "en": "To walk", "hi": "चलना", "trans": "chalna" },
+    { "en": "To work", "hi": "काम करना", "trans": "kaam karna" },
+    { "en": "To play", "hi": "खेलना", "trans": "khelna" }
+  ]
+}

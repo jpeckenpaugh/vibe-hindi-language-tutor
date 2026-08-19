@@ -1,0 +1,26 @@
+{
+  "id": "phrases",
+  "title": "Common Phrases",
+  "items": [
+    { "en": "How are you?", "hi": "आप कैसे हैं?", "trans": "aap kaise hain?" },
+    { "en": "I am fine", "hi": "मैं ठीक हूँ", "trans": "main theek hoon" },
+    { "en": "What is your name?", "hi": "आपका नाम क्या है?", "trans": "aapka naam kya hai?" },
+    { "en": "My name is ...", "hi": "मेरा नाम ... है", "trans": "mera naam ... hai" },
+    { "en": "Nice to meet you", "hi": "आपसे मिलकर खुशी हुई", "trans": "aapse milkar khushi hui" },
+    { "en": "Where are you from?", "hi": "आप कहाँ से हैं?", "trans": "aap kahan se hain?" },
+    { "en": "I do not understand", "hi": "मुझे समझ नहीं आया", "trans": "mujhe samajh nahin aaya" },
+    { "en": "Please speak slowly", "hi": "कृपया धीरे बोलिए", "trans": "kripya dheere boliye" },
+    { "en": "Can you help me?", "hi": "क्या आप मेरी मदद कर सकते हैं?", "trans": "kya aap meri madad kar sakte hain?" },
+    { "en": "I am sorry", "hi": "माफ़ कीजिए", "trans": "maaf kijiye" },
+    { "en": "Excuse me", "hi": "ज़रा सुनिए", "trans": "zara suniye" },
+    { "en": "Good morning", "hi": "सुप्रभात", "trans": "suprabhaat" },
+    { "en": "Good night", "hi": "शुभ रात्रि", "trans": "shubh raatri" },
+    { "en": "See you later", "hi": "फिर मिलेंगे", "trans": "phir milenge" },
+    { "en": "How much is it?", "hi": "इसकी कीमत क्या है?", "trans": "iski keemat kya hai?" },
+    { "en": "I am hungry", "hi": "मुझे भूख लगी है", "trans": "mujhe bhookh lagi hai" },
+    { "en": "I am thirsty", "hi": "मुझे प्यास लगी है", "trans": "mujhe pyaas lagi hai" },
+    { "en": "What time is it?", "hi": "कितने बजे हैं?", "trans": "kitne baje hain?" },
+    { "en": "Come here", "hi": "यहाँ आइए", "trans": "yahaan aaiye" },
+    { "en": "Wait", "hi": "रुकिए", "trans": "rukiye" }
+  ]
+}

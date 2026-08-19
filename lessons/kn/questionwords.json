@@ -1,0 +1,26 @@
+{
+  "id": "questionwords",
+  "title": "Question Words",
+  "items": [
+    { "en": "Who", "kn": "ಯಾರು", "trans": "yaaru" },
+    { "en": "What", "kn": "ಏನು", "trans": "enu" },
+    { "en": "Where", "kn": "ಎಲ್ಲಿ", "trans": "elli" },
+    { "en": "When", "kn": "ಯಾವಾಗ", "trans": "yaavaaga" },
+    { "en": "Why", "kn": "ಏಕೆ", "trans": "eke" },
+    { "en": "How", "kn": "ಹೇಗೆ", "trans": "hege" },
+    { "en": "Which", "kn": "ಯಾವ", "trans": "yaava" },
+    { "en": "How much", "kn": "ಎಷ್ಟು", "trans": "eshtu" },
+    { "en": "How many", "kn": "ಎಷ್ಟು", "trans": "eshtu" },
+    { "en": "Whose", "kn": "ಯಾರ", "trans": "yaara" },
+    { "en": "Whom", "kn": "ಯಾರಿಗೆ", "trans": "yaarige" },
+    { "en": "How old", "kn": "ಎಷ್ಟು ವಯಸ್ಸು", "trans": "eshtu vayassu" },
+    { "en": "How long", "kn": "ಎಷ್ಟು ಸಮಯ", "trans": "eshtu samaya" },
+    { "en": "How often", "kn": "ಎಷ್ಟು ಬಾರಿ", "trans": "eshtu baari" },
+    { "en": "Why not", "kn": "ಏಕೆ ಇಲ್ಲ", "trans": "eke illa" },
+    { "en": "What kind", "kn": "ಯಾವ ರೀತಿ", "trans": "yaava reethi" },
+    { "en": "What time", "kn": "ಯಾವ ಸಮಯ", "trans": "yaava samaya" },
+    { "en": "Who all", "kn": "ಯಾರೆಲ್ಲ", "trans": "yaarella" },
+    { "en": "How far", "kn": "ಎಷ್ಟು ದೂರ", "trans": "eshtu doora" },
+    { "en": "Is it", "kn": "ಅದಾ", "trans": "adaa" }
+  ]
+}

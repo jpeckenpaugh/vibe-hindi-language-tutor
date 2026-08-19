@@ -1,0 +1,26 @@
+{
+  "id": "kitchen",
+  "title": "Kitchen & Cooking",
+  "items": [
+    { "en": "Stove", "hi": "चूल्हा", "trans": "choolha" },
+    { "en": "Gas", "hi": "गैस", "trans": "gas" },
+    { "en": "Pot", "hi": "बर्तन", "trans": "bartan" },
+    { "en": "Pan", "hi": "कड़ाही", "trans": "kadaahi" },
+    { "en": "Ladle", "hi": "कलछी", "trans": "kalchhi" },
+    { "en": "Rice", "hi": "चावल", "trans": "chaaval" },
+    { "en": "Flour", "hi": "आटा", "trans": "aata" },
+    { "en": "Oil", "hi": "तेल", "trans": "tel" },
+    { "en": "Ghee", "hi": "घी", "trans": "ghee" },
+    { "en": "Milk", "hi": "दूध", "trans": "doodh" },
+    { "en": "Curd", "hi": "दही", "trans": "dahi" },
+    { "en": "Bread", "hi": "रोटी", "trans": "roti" },
+    { "en": "Butter", "hi": "मक्खन", "trans": "makkhan" },
+    { "en": "Egg", "hi": "अंडा", "trans": "anda" },
+    { "en": "Meat", "hi": "मांस", "trans": "maans" },
+    { "en": "Chicken", "hi": "मुर्ग़ा", "trans": "murga" },
+    { "en": "To cook", "hi": "पकाना", "trans": "pakana" },
+    { "en": "To boil", "hi": "उबालना", "trans": "ubaalna" },
+    { "en": "To fry", "hi": "तलना", "trans": "talna" },
+    { "en": "To cut", "hi": "काटना", "trans": "kaatna" }
+  ]
+}

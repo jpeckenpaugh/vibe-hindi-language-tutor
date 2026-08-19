@@ -1,0 +1,26 @@
+{
+  "id": "music",
+  "title": "Music & Arts",
+  "items": [
+    { "en": "Song", "kn": "ಹಾಡು", "trans": "haadu" },
+    { "en": "Singer", "kn": "ಗಾಯಕ", "trans": "gaayaka" },
+    { "en": "Dance", "kn": "ನೃತ್ಯ", "trans": "nruthya" },
+    { "en": "Dancer", "kn": "ನರ್ತಕ", "trans": "narthaka" },
+    { "en": "Tabla", "kn": "ತಬಲಾ", "trans": "tabala" },
+    { "en": "Sitar", "kn": "ಸಿತಾರ್", "trans": "sitar" },
+    { "en": "Harmonium", "kn": "ಹಾರ್ಮೋನಿಯಂ", "trans": "harmoniyam" },
+    { "en": "Violin", "kn": "ವಯೋಲಿನ್", "trans": "vayolin" },
+    { "en": "Drum", "kn": "ಡೋಲು", "trans": "dolu" },
+    { "en": "Flute", "kn": "ಕೊಳಲು", "trans": "kolalu" },
+    { "en": "Melody", "kn": "ರಾಗ", "trans": "raaga" },
+    { "en": "Rhythm", "kn": "ಲಯ", "trans": "laya" },
+    { "en": "Lyrics", "kn": "ಸಾಹಿತ್ಯ", "trans": "saahitya" },
+    { "en": "Paint", "kn": "ಬಣ್ಣ", "trans": "banna" },
+    { "en": "Brush", "kn": "ಕುಂಚ", "trans": "kuncha" },
+    { "en": "Picture", "kn": "ಚಿತ್ರ", "trans": "chitra" },
+    { "en": "Pottery", "kn": "ಕುಂಬಾರಿಕೆ", "trans": "kumbaarikke" },
+    { "en": "Sculpture", "kn": "ಶಿಲ್ಪ", "trans": "shilpa" },
+    { "en": "Art", "kn": "ಕಲೆ", "trans": "kale" },
+    { "en": "Performance", "kn": "ಪ್ರದರ್ಶನ", "trans": "pradarshana" }
+  ]
+}

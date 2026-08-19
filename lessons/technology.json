@@ -1,0 +1,26 @@
+{
+  "id": "technology",
+  "title": "Technology & Devices",
+  "items": [
+    { "en": "Computer", "hi": "कंप्यूटर", "trans": "computer" },
+    { "en": "Laptop", "hi": "लैपटॉप", "trans": "laptop" },
+    { "en": "Mobile phone", "hi": "मोबाइल", "trans": "mobile" },
+    { "en": "Television", "hi": "टेलीविज़न", "trans": "television" },
+    { "en": "Radio", "hi": "रेडियो", "trans": "radio" },
+    { "en": "Camera", "hi": "कैमरा", "trans": "camera" },
+    { "en": "Internet", "hi": "इंटरनेट", "trans": "internet" },
+    { "en": "Email", "hi": "ईमेल", "trans": "email" },
+    { "en": "Message", "hi": "संदेश", "trans": "sandesha" },
+    { "en": "Keyboard", "hi": "कीबोर्ड", "trans": "keyboard" },
+    { "en": "Mouse", "hi": "माउस", "trans": "mouse" },
+    { "en": "Screen", "hi": "स्क्रीन", "trans": "screen" },
+    { "en": "Battery", "hi": "बैटरी", "trans": "battery" },
+    { "en": "Charger", "hi": "चार्जर", "trans": "charger" },
+    { "en": "Photo", "hi": "तस्वीर", "trans": "tasveer" },
+    { "en": "Video", "hi": "वीडियो", "trans": "video" },
+    { "en": "Music", "hi": "संगीत", "trans": "sangeet" },
+    { "en": "Application", "hi": "एप्लिकेशन", "trans": "application" },
+    { "en": "Website", "hi": "वेबसाइट", "trans": "website" },
+    { "en": "Password", "hi": "पासवर्ड", "trans": "password" }
+  ]
+}

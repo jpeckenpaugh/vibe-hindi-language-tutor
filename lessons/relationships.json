@@ -1,0 +1,26 @@
+{
+  "id": "relationships",
+  "title": "Relationships & People",
+  "items": [
+    { "en": "Brother", "hi": "भाई", "trans": "bhai" },
+    { "en": "Sister", "hi": "बहन", "trans": "behen" },
+    { "en": "Son", "hi": "बेटा", "trans": "beta" },
+    { "en": "Daughter", "hi": "बेटी", "trans": "beti" },
+    { "en": "Grandfather", "hi": "दादा", "trans": "daada" },
+    { "en": "Grandmother", "hi": "दादी", "trans": "daadi" },
+    { "en": "Uncle", "hi": "चाचा", "trans": "chaacha" },
+    { "en": "Aunt", "hi": "चाची", "trans": "chaachi" },
+    { "en": "Cousin", "hi": "चचेरा भाई", "trans": "chachera bhai" },
+    { "en": "Nephew", "hi": "भतीजा", "trans": "bhatija" },
+    { "en": "Niece", "hi": "भतीजी", "trans": "bhatiji" },
+    { "en": "Husband", "hi": "पति", "trans": "pati" },
+    { "en": "Wife", "hi": "पत्नी", "trans": "patni" },
+    { "en": "In-law", "hi": "रिश्तेदार", "trans": "rishtedaar" },
+    { "en": "Guest", "hi": "मेहमान", "trans": "mehmaan" },
+    { "en": "Neighbour", "hi": "पड़ोसी", "trans": "padosi" },
+    { "en": "Stranger", "hi": "अजनबी", "trans": "ajnabi" },
+    { "en": "Relative", "hi": "संबंधी", "trans": "sambandhi" },
+    { "en": "Elder", "hi": "बड़े", "trans": "bade" },
+    { "en": "Younger", "hi": "छोटे", "trans": "chhote" }
+  ]
+}

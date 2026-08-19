@@ -1,0 +1,26 @@
+{
+  "id": "opposites",
+  "title": "Opposites",
+  "items": [
+    { "en": "Open", "hi": "खुला", "trans": "khula" },
+    { "en": "Closed", "hi": "बंद", "trans": "band" },
+    { "en": "Full", "hi": "भरा", "trans": "bhara" },
+    { "en": "Empty", "hi": "खाली", "trans": "khaali" },
+    { "en": "Near", "hi": "पास", "trans": "paas" },
+    { "en": "Far", "hi": "दूर", "trans": "door" },
+    { "en": "Heavy", "hi": "भारी", "trans": "bhaari" },
+    { "en": "Light", "hi": "हल्का", "trans": "halka" },
+    { "en": "Wide", "hi": "चौड़ा", "trans": "chauda" },
+    { "en": "Narrow", "hi": "तंग", "trans": "tang" },
+    { "en": "Rich", "hi": "अमीर", "trans": "ameer" },
+    { "en": "Poor", "hi": "गरीब", "trans": "gareeb" },
+    { "en": "Easy", "hi": "आसान", "trans": "aasaan" },
+    { "en": "Difficult", "hi": "कठिन", "trans": "kathin" },
+    { "en": "Strong", "hi": "मज़बूत", "trans": "mazboot" },
+    { "en": "Weak", "hi": "कमज़ोर", "trans": "kamzor" },
+    { "en": "First", "hi": "पहला", "trans": "pehla" },
+    { "en": "Last", "hi": "आख़िरी", "trans": "aakhiri" },
+    { "en": "Young", "hi": "जवान", "trans": "jawan" },
+    { "en": "Old", "hi": "बूढ़ा", "trans": "boodha" }
+  ]
+}

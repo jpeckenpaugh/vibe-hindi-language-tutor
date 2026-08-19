@@ -1,0 +1,26 @@
+{
+  "id": "clothing",
+  "title": "Clothing",
+  "items": [
+    { "en": "Shirt", "hi": "कमीज़", "trans": "kameez" },
+    { "en": "Trousers", "hi": "पतलून", "trans": "patloon" },
+    { "en": "Saree", "hi": "साड़ी", "trans": "saadi" },
+    { "en": "Kurta", "hi": "कुर्ता", "trans": "kurta" },
+    { "en": "Dhoti", "hi": "धोती", "trans": "dhoti" },
+    { "en": "Dress", "hi": "पोशाक", "trans": "poshaak" },
+    { "en": "Shawl", "hi": "शॉल", "trans": "shawl" },
+    { "en": "Coat", "hi": "कोट", "trans": "kot" },
+    { "en": "Socks", "hi": "मोज़े", "trans": "moze" },
+    { "en": "Shoes", "hi": "जूते", "trans": "joote" },
+    { "en": "Hat", "hi": "टोपी", "trans": "topi" },
+    { "en": "Scarf", "hi": "दुपट्टा", "trans": "dupatta" },
+    { "en": "Gloves", "hi": "दस्ताने", "trans": "dastaane" },
+    { "en": "Belt", "hi": "पट्टा", "trans": "patta" },
+    { "en": "Shorts", "hi": "शॉर्ट्स", "trans": "shorts" },
+    { "en": "Sweater", "hi": "स्वेटर", "trans": "sweater" },
+    { "en": "Undergarment", "hi": "अंदर का कपड़ा", "trans": "andar ka kapda" },
+    { "en": "Button", "hi": "बटन", "trans": "batan" },
+    { "en": "Sleeve", "hi": "आस्तीन", "trans": "aasteen" },
+    { "en": "Pocket", "hi": "जेब", "trans": "jeb" }
+  ]
+}

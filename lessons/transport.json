@@ -1,0 +1,26 @@
+{
+  "id": "transport",
+  "title": "Transport & Vehicles",
+  "items": [
+    { "en": "Car", "hi": "कार", "trans": "car" },
+    { "en": "Bus", "hi": "बस", "trans": "bus" },
+    { "en": "Train", "hi": "रेलगाड़ी", "trans": "relgaadi" },
+    { "en": "Aeroplane", "hi": "हवाई जहाज़", "trans": "hawaai jahaaz" },
+    { "en": "Bicycle", "hi": "साइकिल", "trans": "saikil" },
+    { "en": "Motorbike", "hi": "मोटरसाइकिल", "trans": "motarsaikil" },
+    { "en": "Auto rickshaw", "hi": "ऑटो", "trans": "auto" },
+    { "en": "Truck", "hi": "ट्रक", "trans": "truck" },
+    { "en": "Taxi", "hi": "टैक्सी", "trans": "taxi" },
+    { "en": "Boat", "hi": "नाव", "trans": "naav" },
+    { "en": "Ship", "hi": "जहाज़", "trans": "jahaaz" },
+    { "en": "Tractor", "hi": "ट्रैक्टर", "trans": "tractor" },
+    { "en": "Helicopter", "hi": "हेलीकॉप्टर", "trans": "helicopter" },
+    { "en": "Road", "hi": "सड़क", "trans": "sadak" },
+    { "en": "Petrol", "hi": "पेट्रोल", "trans": "petrol" },
+    { "en": "Ticket", "hi": "टिकट", "trans": "ticket" },
+    { "en": "Wheel", "hi": "पहिया", "trans": "pahiya" },
+    { "en": "Speed", "hi": "रफ़्तार", "trans": "raftaar" },
+    { "en": "Journey", "hi": "यात्रा", "trans": "yaatra" },
+    { "en": "Driver", "hi": "चालक", "trans": "chaalak" }
+  ]
+}

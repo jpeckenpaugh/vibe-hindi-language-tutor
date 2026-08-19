@@ -1,0 +1,26 @@
+{
+  "id": "body",
+  "title": "Body Parts",
+  "items": [
+    { "en": "Head", "kn": "ತಲೆ", "trans": "tale" },
+    { "en": "Hair", "kn": "ಕೂದಲು", "trans": "koodalu" },
+    { "en": "Face", "kn": "ಮುಖ", "trans": "mukha" },
+    { "en": "Eye", "kn": "ಕಣ್ಣು", "trans": "kannu" },
+    { "en": "Ear", "kn": "ಕಿವಿ", "trans": "kivi" },
+    { "en": "Nose", "kn": "ಮೂಗು", "trans": "moogu" },
+    { "en": "Mouth", "kn": "ಬಾಯಿ", "trans": "baayi" },
+    { "en": "Tooth", "kn": "ಹಲ್ಲು", "trans": "hallu" },
+    { "en": "Tongue", "kn": "ನಾಲಿಗೆ", "trans": "naalige" },
+    { "en": "Neck", "kn": "ಕತ್ತು", "trans": "kattu" },
+    { "en": "Shoulder", "kn": "ಭುಜ", "trans": "bhuja" },
+    { "en": "Arm", "kn": "ತೋಳು", "trans": "tolu" },
+    { "en": "Hand", "kn": "ಕೈ", "trans": "kai" },
+    { "en": "Finger", "kn": "ಬೆರಳು", "trans": "beralu" },
+    { "en": "Leg", "kn": "ಕಾಲು", "trans": "kaalu" },
+    { "en": "Knee", "kn": "ಮೊಣಕಾಲು", "trans": "monakaalu" },
+    { "en": "Foot", "kn": "ಪಾದ", "trans": "paada" },
+    { "en": "Heart", "kn": "ಹೃದಯ", "trans": "hrudaya" },
+    { "en": "Belly", "kn": "ಹೊಟ್ಟೆ", "trans": "hotte" },
+    { "en": "Back", "kn": "ಬೆನ್ನು", "trans": "bennu" }
+  ]
+}

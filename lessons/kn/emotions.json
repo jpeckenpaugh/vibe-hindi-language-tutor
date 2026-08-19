@@ -1,0 +1,26 @@
+{
+  "id": "emotions",
+  "title": "Emotions & Feelings",
+  "items": [
+    { "en": "Happy", "kn": "ಸಂತೋಷ", "trans": "santhosha" },
+    { "en": "Sad", "kn": "ದುಃಖ", "trans": "duhkha" },
+    { "en": "Angry", "kn": "ಕೋಪ", "trans": "kopa" },
+    { "en": "Afraid", "kn": "ಭಯ", "trans": "bhaya" },
+    { "en": "Surprised", "kn": "ಆಶ್ಚರ್ಯ", "trans": "aashcharya" },
+    { "en": "Excited", "kn": "ಉತ್ಸಾಹ", "trans": "utsaaha" },
+    { "en": "Tired", "kn": "ಸುಸ್ತು", "trans": "sustu" },
+    { "en": "Bored", "kn": "ಬೇಸರ", "trans": "besara" },
+    { "en": "Proud", "kn": "ಹೆಮ್ಮೆ", "trans": "hemme" },
+    { "en": "Jealous", "kn": "ಅಸೂಯೆ", "trans": "asooye" },
+    { "en": "Shy", "kn": "ನಾಚಿಕೆ", "trans": "naachike" },
+    { "en": "Worried", "kn": "ಚಿಂತೆ", "trans": "chinte" },
+    { "en": "Calm", "kn": "ಶಾಂತ", "trans": "shaanta" },
+    { "en": "Friendly", "kn": "ಸ್ನೇಹಪರ", "trans": "sneehapara" },
+    { "en": "Kind", "kn": "ದಯಾಳು", "trans": "dayaalu" },
+    { "en": "Lonely", "kn": "ಒಂಟಿ", "trans": "onti" },
+    { "en": "Confused", "kn": "ಗೊಂದಲ", "trans": "gondala" },
+    { "en": "Humble", "kn": "ವಿನಮ್ರ", "trans": "vinamra" },
+    { "en": "Grateful", "kn": "ಕೃತಜ್ಞ", "trans": "kruthagnya" },
+    { "en": "Hopeful", "kn": "ಆಶಾವಾದಿ", "trans": "ashaavaadi" }
+  ]
+}

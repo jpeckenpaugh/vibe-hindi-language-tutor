@@ -1,0 +1,26 @@
+{
+  "id": "family",
+  "title": "Family & People",
+  "items": [
+    { "en": "Brother", "kn": "ಸಹೋದರ", "trans": "sahodara" },
+    { "en": "Sister", "kn": "ಸಹೋದರಿ", "trans": "sahodari" },
+    { "en": "Son", "kn": "ಮಗ", "trans": "maga" },
+    { "en": "Daughter", "kn": "ಮಗಳು", "trans": "magalu" },
+    { "en": "Grandmother", "kn": "ಅಜ್ಜಿ", "trans": "ajji" },
+    { "en": "Grandfather", "kn": "ಅಜ್ಜ", "trans": "ajja" },
+    { "en": "Uncle", "kn": "ಚಿಕ್ಕಪ್ಪ", "trans": "chikkappa" },
+    { "en": "Aunt", "kn": "ಚಿಕ್ಕಮ್ಮ", "trans": "chikkamma" },
+    { "en": "Husband", "kn": "ಪತಿ", "trans": "pathi" },
+    { "en": "Wife", "kn": "ಪತ್ನಿ", "trans": "pathni" },
+    { "en": "Child", "kn": "ಮಗು", "trans": "magu" },
+    { "en": "Man", "kn": "ಪುರುಷ", "trans": "purusha" },
+    { "en": "Woman", "kn": "ಸ್ತ್ರೀ", "trans": "stree" },
+    { "en": "Boy", "kn": "ಹುಡುಗ", "trans": "huduga" },
+    { "en": "Girl", "kn": "ಹುಡುಗಿ", "trans": "hudugi" },
+    { "en": "People", "kn": "ಜನ", "trans": "jana" },
+    { "en": "Neighbor", "kn": "ನೆರೆಹೊರೆಯವರು", "trans": "nerehoreyavaru" },
+    { "en": "Teacher", "kn": "ಶಿಕ್ಷಕ", "trans": "shikshaka" },
+    { "en": "Doctor", "kn": "ವೈದ್ಯ", "trans": "vaidya" },
+    { "en": "Family", "kn": "ಕುಟುಂಬ", "trans": "kutumba" }
+  ]
+}

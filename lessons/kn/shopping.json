@@ -1,0 +1,26 @@
+{
+  "id": "shopping",
+  "title": "Shopping",
+  "items": [
+    { "en": "Price", "kn": "ಬೆಲೆ", "trans": "bele" },
+    { "en": "Cheap", "kn": "ಅಗ್ಗ", "trans": "agga" },
+    { "en": "Expensive", "kn": "ದುಬಾರಿ", "trans": "dubaari" },
+    { "en": "Shop", "kn": "ಅಂಗಡಿ", "trans": "angadi" },
+    { "en": "To buy", "kn": "ಖರೀದಿಸು", "trans": "khareedisu" },
+    { "en": "To sell", "kn": "ಮಾರು", "trans": "maaru" },
+    { "en": "Money", "kn": "ಹಣ", "trans": "hana" },
+    { "en": "Rupee", "kn": "ರೂಪಾಯಿ", "trans": "roopaayi" },
+    { "en": "Change", "kn": "ಚಿಲ್ಲರೆ", "trans": "chillare" },
+    { "en": "Bill", "kn": "ಬಿಲ್", "trans": "bil" },
+    { "en": "Discount", "kn": "ರಿಯಾಯಿತಿ", "trans": "riyaayithi" },
+    { "en": "Bargain", "kn": "ಚೌಕಾಶಿ", "trans": "chaukaashi" },
+    { "en": "Bag", "kn": "ಚೀಲ", "trans": "cheela" },
+    { "en": "Basket", "kn": "ಬುಟ್ಟಿ", "trans": "butti" },
+    { "en": "Grocery", "kn": "ಕಿರಾಣಿ", "trans": "kiraani" },
+    { "en": "Vegetable market", "kn": "ತರಕಾರಿ ಮಾರುಕಟ್ಟೆ", "trans": "tarakaari maarukatte" },
+    { "en": "Size", "kn": "ಗಾತ್ರ", "trans": "gaatra" },
+    { "en": "Color", "kn": "ಬಣ್ಣ", "trans": "banna" },
+    { "en": "Customer", "kn": "ಗ್ರಾಹಕ", "trans": "graahaka" },
+    { "en": "Receipt", "kn": "ರಸೀದಿ", "trans": "raseedi" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "spices",
+  "title": "Spices & Flavors",
+  "items": [
+    { "en": "Turmeric", "hi": "हल्दी", "trans": "haldi" },
+    { "en": "Cumin", "hi": "जीरा", "trans": "jeera" },
+    { "en": "Coriander", "hi": "धनिया", "trans": "dhaniya" },
+    { "en": "Chilli powder", "hi": "लाल मिर्च", "trans": "laal mirch" },
+    { "en": "Garam masala", "hi": "गरम मसाला", "trans": "garam masala" },
+    { "en": "Ginger", "hi": "अदरक", "trans": "adrak" },
+    { "en": "Garlic", "hi": "लहसुन", "trans": "lahsun" },
+    { "en": "Mustard", "hi": "सरसों", "trans": "sarson" },
+    { "en": "Salt", "hi": "नमक", "trans": "namak" },
+    { "en": "Sugar", "hi": "चीनी", "trans": "cheeni" },
+    { "en": "Pepper", "hi": "काली मिर्च", "trans": "kaali mirch" },
+    { "en": "Cardamom", "hi": "इलायची", "trans": "ilaaychi" },
+    { "en": "Cinnamon", "hi": "दालचीनी", "trans": "daalcheeni" },
+    { "en": "Clove", "hi": "लौंग", "trans": "laung" },
+    { "en": "Saffron", "hi": "केसर", "trans": "kesar" },
+    { "en": "Asafoetida", "hi": "हींग", "trans": "heeng" },
+    { "en": "Fenugreek", "hi": "मेथी", "trans": "methi" },
+    { "en": "Carom seeds", "hi": "अजवाइन", "trans": "ajwain" },
+    { "en": "Curry leaves", "hi": "कढ़ी पत्ता", "trans": "kadhi patta" },
+    { "en": "Tamarind", "hi": "इमली", "trans": "imli" }
+  ]
+}

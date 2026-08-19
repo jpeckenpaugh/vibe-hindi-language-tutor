@@ -1,0 +1,26 @@
+{
+  "id": "places",
+  "title": "Places in Town",
+  "items": [
+    { "en": "Market", "kn": "ಮಾರುಕಟ್ಟೆ", "trans": "maarukatte" },
+    { "en": "Market square", "kn": "ಚೌಕ", "trans": "chauka" },
+    { "en": "Hospital", "kn": "ಆಸ್ಪತ್ರೆ", "trans": "aaspathre" },
+    { "en": "Station", "kn": "ನಿಲ್ದಾಣ", "trans": "nildhaana" },
+    { "en": "Airport", "kn": "ವಿಮಾನ ನಿಲ್ದಾಣ", "trans": "vimaana nildhaana" },
+    { "en": "Temple", "kn": "ದೇವಸ್ಥಾನ", "trans": "devasthaana" },
+    { "en": "Mosque", "kn": "ಮಸೀದಿ", "trans": "maseedi" },
+    { "en": "Bank", "kn": "ಬ್ಯಾಂಕ್", "trans": "byank" },
+    { "en": "Post office", "kn": "ಅಂಚೆ ಕಚೇರಿ", "trans": "anche kacheri" },
+    { "en": "Park", "kn": "ಉದ್ಯಾನವನ", "trans": "udyaanavana" },
+    { "en": "Restaurant", "kn": "ಹೋಟೆಲ್", "trans": "hotel" },
+    { "en": "Hotel", "kn": "ವಸತಿ ಗೃಹ", "trans": "vasathi gruha" },
+    { "en": "Cinema", "kn": "ಸಿನಿಮಾ", "trans": "sinima" },
+    { "en": "Library", "kn": "ಗ್ರಂಥಾಲಯ", "trans": "granthaalaya" },
+    { "en": "School", "kn": "ಶಾಲೆ", "trans": "shaale" },
+    { "en": "College", "kn": "ಕಾಲೇಜು", "trans": "kaaleju" },
+    { "en": "Street", "kn": "ಬೀದಿ", "trans": "beedi" },
+    { "en": "Bridge", "kn": "ಸೇತುವೆ", "trans": "setuve" },
+    { "en": "Village", "kn": "ಹಳ್ಳಿ", "trans": "halli" },
+    { "en": "City", "kn": "ನಗರ", "trans": "nagara" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "time",
+  "title": "Time & Days",
+  "items": [
+    { "en": "Today", "kn": "ಇಂದು", "trans": "indu" },
+    { "en": "Tomorrow", "kn": "ನಾಳೆ", "trans": "naale" },
+    { "en": "Yesterday", "kn": "ನಿನ್ನೆ", "trans": "ninne" },
+    { "en": "Hour", "kn": "ಗಂಟೆ", "trans": "gante" },
+    { "en": "Minute", "kn": "ನಿಮಿಷ", "trans": "nimisha" },
+    { "en": "Week", "kn": "ವಾರ", "trans": "vaara" },
+    { "en": "Month", "kn": "ತಿಂಗಳು", "trans": "tingalu" },
+    { "en": "Year", "kn": "ವರ್ಷ", "trans": "varsha" },
+    { "en": "Monday", "kn": "ಸೋಮವಾರ", "trans": "somavaara" },
+    { "en": "Tuesday", "kn": "ಮಂಗಳವಾರ", "trans": "mangalavaara" },
+    { "en": "Wednesday", "kn": "ಬುಧವಾರ", "trans": "budhavaara" },
+    { "en": "Thursday", "kn": "ಗುರುವಾರ", "trans": "guruvaara" },
+    { "en": "Friday", "kn": "ಶುಕ್ರವಾರ", "trans": "shukravaara" },
+    { "en": "Saturday", "kn": "ಶನಿವಾರ", "trans": "shanivaara" },
+    { "en": "Sunday", "kn": "ಭಾನುವಾರ", "trans": "bhaanuvaara" },
+    { "en": "Day", "kn": "ದಿನ", "trans": "dina" },
+    { "en": "Night", "kn": "ರಾತ್ರಿ", "trans": "raatri" },
+    { "en": "Morning", "kn": "ಬೆಳಿಗ್ಗೆ", "trans": "beligge" },
+    { "en": "Evening", "kn": "ಸಂಜೆ", "trans": "sanje" },
+    { "en": "Clock", "kn": "ಗಡಿಯಾರ", "trans": "gadiyaara" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "spices",
+  "title": "Spices & Flavors",
+  "items": [
+    { "en": "Turmeric", "kn": "ಅರಿಶಿನ", "trans": "arishina" },
+    { "en": "Cumin", "kn": "ಜೀರಿಗೆ", "trans": "jeerige" },
+    { "en": "Coriander", "kn": "ಕೊತ್ತಂಬರಿ", "trans": "kottambari" },
+    { "en": "Chilli powder", "kn": "ಮೆಣಸಿನ ಪುಡಿ", "trans": "menasina pudi" },
+    { "en": "Garam masala", "kn": "ಗರಂ ಮಸಾಲಾ", "trans": "garam masaala" },
+    { "en": "Ginger", "kn": "ಶುಂಠಿ", "trans": "shunti" },
+    { "en": "Garlic", "kn": "ಬೆಳ್ಳುಳ್ಳಿ", "trans": "bellulli" },
+    { "en": "Mustard", "kn": "ಸಾಸಿವೆ", "trans": "saasive" },
+    { "en": "Salt", "kn": "ಉಪ್ಪು", "trans": "uppu" },
+    { "en": "Sugar", "kn": "ಸಕ್ಕರೆ", "trans": "sakkare" },
+    { "en": "Pepper", "kn": "ಕರಿಮೆಣಸು", "trans": "karimenasu" },
+    { "en": "Cardamom", "kn": "ಏಲಕ್ಕಿ", "trans": "elakki" },
+    { "en": "Cinnamon", "kn": "ದಾಲ್ಚಿನ್ನಿ", "trans": "daalchinna" },
+    { "en": "Clove", "kn": "ಲವಂಗ", "trans": "lavanga" },
+    { "en": "Saffron", "kn": "ಕೇಸರಿ", "trans": "kesari" },
+    { "en": "Asafoetida", "kn": "ಇಂಗು", "trans": "ingu" },
+    { "en": "Fenugreek", "kn": "ಮೆಂತ್ಯ", "trans": "menthya" },
+    { "en": "Carom seeds", "kn": "ಓಮ", "trans": "oma" },
+    { "en": "Curry leaves", "kn": "ಕರಿಬೇವು", "trans": "karibevu" },
+    { "en": "Tamarind", "kn": "ಹುಣಸೆ", "trans": "hunase" }
+  ]
+}

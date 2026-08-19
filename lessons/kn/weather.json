@@ -1,0 +1,26 @@
+{
+  "id": "weather",
+  "title": "Nature & Weather",
+  "items": [
+    { "en": "Rain", "kn": "ಮಳೆ", "trans": "male" },
+    { "en": "Cloud", "kn": "ಮೋಡ", "trans": "moda" },
+    { "en": "Wind", "kn": "ಗಾಳಿ", "trans": "gaali" },
+    { "en": "Sky", "kn": "ಆಕಾಶ", "trans": "aakaasha" },
+    { "en": "Star", "kn": "ನಕ್ಷತ್ರ", "trans": "nakshatra" },
+    { "en": "Moon", "kn": "ಚಂದ್ರ", "trans": "chandra" },
+    { "en": "Earth", "kn": "ಭೂಮಿ", "trans": "bhoomi" },
+    { "en": "Fire", "kn": "ಬೆಂಕಿ", "trans": "benki" },
+    { "en": "Water", "kn": "ನೀರು", "trans": "neeru" },
+    { "en": "River", "kn": "ನದಿ", "trans": "nadi" },
+    { "en": "Sea", "kn": "ಸಮುದ್ರ", "trans": "samudra" },
+    { "en": "Mountain", "kn": "ಪರ್ವತ", "trans": "parvatha" },
+    { "en": "Tree", "kn": "ಮರ", "trans": "mara" },
+    { "en": "Flower", "kn": "ಹೂವು", "trans": "hoovu" },
+    { "en": "Leaf", "kn": "ಎಲೆ", "trans": "ele" },
+    { "en": "Stone", "kn": "ಕಲ್ಲು", "trans": "kallu" },
+    { "en": "Sand", "kn": "ಮರಳು", "trans": "maralu" },
+    { "en": "Storm", "kn": "ಬಿರುಗಾಳಿ", "trans": "birugaali" },
+    { "en": "Snow", "kn": "ಹಿಮ", "trans": "hima" },
+    { "en": "Heat", "kn": "ಬಿಸಿಲು", "trans": "bisilu" }
+  ]
+}

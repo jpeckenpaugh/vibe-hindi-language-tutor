@@ -1,0 +1,26 @@
+{
+  "id": "festivals",
+  "title": "Festivals & Celebrations",
+  "items": [
+    { "en": "Diwali", "kn": "ದೀಪಾವಳಿ", "trans": "deepaavali" },
+    { "en": "Holi", "kn": "ಹೋಳಿ", "trans": "holi" },
+    { "en": "Eid", "kn": "ಈದ್", "trans": "eed" },
+    { "en": "Christmas", "kn": "ಕ್ರಿಸ್ಮಸ್", "trans": "krismas" },
+    { "en": "New Year", "kn": "ಹೊಸ ವರ್ಷ", "trans": "hosa varsha" },
+    { "en": "Birthday", "kn": "ಜನ್ಮದಿನ", "trans": "janmadina" },
+    { "en": "Wedding", "kn": "ಮದುವೆ", "trans": "maduve" },
+    { "en": "Festival", "kn": "ಹಬ್ಬ", "trans": "habba" },
+    { "en": "Holiday", "kn": "ರಜೆ", "trans": "raje" },
+    { "en": "Celebration", "kn": "ಸಂಭ್ರಮ", "trans": "sambhrama" },
+    { "en": "Gift", "kn": "ಉಡುಗೊರೆ", "trans": "udugore" },
+    { "en": "Candle", "kn": "ಮೇಣದಬತ್ತಿ", "trans": "menadabatti" },
+    { "en": "Lamp", "kn": "ದೀಪ", "trans": "deepa" },
+    { "en": "Rangoli", "kn": "ರಂಗೋಲಿ", "trans": "rangoli" },
+    { "en": "Firecracker", "kn": "ಪಟಾಕಿ", "trans": "pataaki" },
+    { "en": "Sweets", "kn": "ಸಿಹಿ", "trans": "sihi" },
+    { "en": "Feast", "kn": "ಔತಣ", "trans": "authana" },
+    { "en": "Prayer", "kn": "ಪ್ರಾರ್ಥನೆ", "trans": "praarthane" },
+    { "en": "Blessing", "kn": "ಆಶೀರ್ವಾದ", "trans": "aashirvaada" },
+    { "en": "Parade", "kn": "ಮೆರವಣಿಗೆ", "trans": "meravanige" }
+  ]
+}

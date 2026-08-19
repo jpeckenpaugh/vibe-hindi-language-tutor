@@ -1,0 +1,26 @@
+{
+  "id": "festivals",
+  "title": "Festivals & Celebrations",
+  "items": [
+    { "en": "Diwali", "hi": "दिवाली", "trans": "diwaali" },
+    { "en": "Holi", "hi": "होली", "trans": "holi" },
+    { "en": "Eid", "hi": "ईद", "trans": "eed" },
+    { "en": "Christmas", "hi": "क्रिसमस", "trans": "krisamas" },
+    { "en": "New Year", "hi": "नया साल", "trans": "naya saal" },
+    { "en": "Birthday", "hi": "जन्मदिन", "trans": "janmdin" },
+    { "en": "Wedding", "hi": "शादी", "trans": "shaadi" },
+    { "en": "Festival", "hi": "त्योहार", "trans": "tyohaar" },
+    { "en": "Holiday", "hi": "छुट्टी", "trans": "chhutti" },
+    { "en": "Celebration", "hi": "उत्सव", "trans": "utsav" },
+    { "en": "Gift", "hi": "उपहार", "trans": "upahaar" },
+    { "en": "Candle", "hi": "मोमबत्ती", "trans": "mombatti" },
+    { "en": "Lamp", "hi": "दीया", "trans": "diya" },
+    { "en": "Rangoli", "hi": "रंगोली", "trans": "rangoli" },
+    { "en": "Firecracker", "hi": "पटाखा", "trans": "pataakha" },
+    { "en": "Sweets", "hi": "मिठाई", "trans": "mithai" },
+    { "en": "Feast", "hi": "भोज", "trans": "bhoj" },
+    { "en": "Prayer", "hi": "प्रार्थना", "trans": "prarthna" },
+    { "en": "Blessing", "hi": "आशीर्वाद", "trans": "aashirwaad" },
+    { "en": "Parade", "hi": "जुलूस", "trans": "juloos" }
+  ]
+}

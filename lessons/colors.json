@@ -1,0 +1,26 @@
+{
+  "id": "colors",
+  "title": "Colors",
+  "items": [
+    { "en": "Red", "hi": "लाल", "trans": "laal" },
+    { "en": "Blue", "hi": "नीला", "trans": "neela" },
+    { "en": "Yellow", "hi": "पीला", "trans": "peela" },
+    { "en": "Green", "hi": "हरा", "trans": "hara" },
+    { "en": "Black", "hi": "काला", "trans": "kaala" },
+    { "en": "White", "hi": "सफ़ेद", "trans": "safed" },
+    { "en": "Orange", "hi": "नारंगी", "trans": "naarangi" },
+    { "en": "Pink", "hi": "गुलाबी", "trans": "gulaabi" },
+    { "en": "Purple", "hi": "बैंगनी", "trans": "baingani" },
+    { "en": "Brown", "hi": "भूरा", "trans": "bhoora" },
+    { "en": "Grey", "hi": "धूसर", "trans": "dhoosar" },
+    { "en": "Gold", "hi": "सुनहरा", "trans": "sunhara" },
+    { "en": "Silver", "hi": "चाँदी", "trans": "chaandi" },
+    { "en": "Light", "hi": "हल्का", "trans": "halka" },
+    { "en": "Dark", "hi": "गहरा", "trans": "gahara" },
+    { "en": "Bright", "hi": "चमकीला", "trans": "chamkeela" },
+    { "en": "Colourful", "hi": "रंगीन", "trans": "rangeen" },
+    { "en": "Sky blue", "hi": "आसमानी", "trans": "aasmaani" },
+    { "en": "Maroon", "hi": "गहरा लाल", "trans": "gahara laal" },
+    { "en": "Turquoise", "hi": "फ़िरोज़ी", "trans": "firozi" }
+  ]
+}

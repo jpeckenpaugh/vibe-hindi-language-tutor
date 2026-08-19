@@ -1,0 +1,26 @@
+{
+  "id": "directions",
+  "title": "Directions & Positions",
+  "items": [
+    { "en": "Here", "kn": "ಇಲ್ಲಿ", "trans": "illi" },
+    { "en": "There", "kn": "ಅಲ್ಲಿ", "trans": "alli" },
+    { "en": "Left", "kn": "ಎಡ", "trans": "eda" },
+    { "en": "Right", "kn": "ಬಲ", "trans": "bala" },
+    { "en": "Straight", "kn": "ನೇರ", "trans": "nera" },
+    { "en": "Up", "kn": "ಮೇಲೆ", "trans": "mele" },
+    { "en": "Down", "kn": "ಕೆಳಗೆ", "trans": "kelage" },
+    { "en": "Inside", "kn": "ಒಳಗೆ", "trans": "olage" },
+    { "en": "Outside", "kn": "ಹೊರಗೆ", "trans": "horage" },
+    { "en": "Near", "kn": "ಹತ್ತಿರ", "trans": "hattira" },
+    { "en": "Far", "kn": "ದೂರ", "trans": "doora" },
+    { "en": "North", "kn": "ಉತ್ತರ", "trans": "uttara" },
+    { "en": "South", "kn": "ದಕ್ಷಿಣ", "trans": "dakshina" },
+    { "en": "East", "kn": "ಪೂರ್ವ", "trans": "poorva" },
+    { "en": "West", "kn": "ಪಶ್ಚಿಮ", "trans": "pashchima" },
+    { "en": "Ahead", "kn": "ಮುಂದೆ", "trans": "munde" },
+    { "en": "Behind", "kn": "ಹಿಂದೆ", "trans": "hinde" },
+    { "en": "Above", "kn": "ಮೇಲೆ", "trans": "mele" },
+    { "en": "Below", "kn": "ಕೆಳಗೆ", "trans": "kelage" },
+    { "en": "Beside", "kn": "ಪಕ್ಕದಲ್ಲಿ", "trans": "pakkadalli" }
+  ]
+}

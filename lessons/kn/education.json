@@ -1,0 +1,26 @@
+{
+  "id": "education",
+  "title": "School & Education",
+  "items": [
+    { "en": "Classroom", "kn": "ತರಗತಿ", "trans": "taragati" },
+    { "en": "Chalk", "kn": "ಸೀಮೆಸುಣ್ಣ", "trans": "seemesunna" },
+    { "en": "Blackboard", "kn": "ಕಪ್ಪುಹಲಗೆ", "trans": "kappuhalage" },
+    { "en": "Pen", "kn": "ಲೇಖನಿ", "trans": "lekhani" },
+    { "en": "Pencil", "kn": "ಪೆನ್ಸಿಲ್", "trans": "pensil" },
+    { "en": "Notebook", "kn": "ಕಾಪಿ", "trans": "kaapi" },
+    { "en": "Paper", "kn": "ಕಾಗದ", "trans": "kaagada" },
+    { "en": "Syllabus", "kn": "ಪಠ್ಯಕ್ರಮ", "trans": "pathyakrama" },
+    { "en": "Question", "kn": "ಪ್ರಶ್ನೆ", "trans": "prashne" },
+    { "en": "Answer", "kn": "ಉತ್ತರ", "trans": "uttara" },
+    { "en": "Homework", "kn": "ಮನೆಕೆಲಸ", "trans": "manekelasa" },
+    { "en": "Exam", "kn": "ಪರೀಕ್ಷೆ", "trans": "pareekshe" },
+    { "en": "Result", "kn": "ಫಲಿತಾಂಶ", "trans": "phalitaamsha" },
+    { "en": "Marks", "kn": "ಅಂಕ", "trans": "anka" },
+    { "en": "Lesson", "kn": "ಪಾಠ", "trans": "paatha" },
+    { "en": "Map", "kn": "ನಕ್ಷೆ", "trans": "nakshe" },
+    { "en": "Ruler", "kn": "ಸ್ಕೇಲ್", "trans": "skel" },
+    { "en": "Bag", "kn": "ಬ್ಯಾಗ್", "trans": "byag" },
+    { "en": "Attendance", "kn": "ಹಾಜರಾತಿ", "trans": "haajaaraathi" },
+    { "en": "Knowledge", "kn": "ಜ್ಞಾನ", "trans": "jnaana" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "emotions",
+  "title": "Emotions & Feelings",
+  "items": [
+    { "en": "Happy", "hi": "खुश", "trans": "khush" },
+    { "en": "Sad", "hi": "उदास", "trans": "udaas" },
+    { "en": "Angry", "hi": "गुस्सा", "trans": "gussa" },
+    { "en": "Afraid", "hi": "डरा हुआ", "trans": "dara hua" },
+    { "en": "Surprised", "hi": "हैरान", "trans": "hairaan" },
+    { "en": "Excited", "hi": "उत्साहित", "trans": "utsaahit" },
+    { "en": "Tired", "hi": "थका हुआ", "trans": "thaka hua" },
+    { "en": "Bored", "hi": "ऊबा हुआ", "trans": "ooba hua" },
+    { "en": "Proud", "hi": "गर्वित", "trans": "garvit" },
+    { "en": "Jealous", "hi": "ईर्ष्यालु", "trans": "eershyalu" },
+    { "en": "Shy", "hi": "शर्मीला", "trans": "sharmila" },
+    { "en": "Worried", "hi": "चिंतित", "trans": "chintit" },
+    { "en": "Calm", "hi": "शांत", "trans": "shaant" },
+    { "en": "Friendly", "hi": "मिलनसार", "trans": "milansaar" },
+    { "en": "Kind", "hi": "दयालु", "trans": "dayaalu" },
+    { "en": "Lonely", "hi": "अकेला", "trans": "akela" },
+    { "en": "Confused", "hi": "उलझन में", "trans": "uljhan mein" },
+    { "en": "Humble", "hi": "विनम्र", "trans": "vinamra" },
+    { "en": "Grateful", "hi": "आभारी", "trans": "aabhaari" },
+    { "en": "Hopeful", "hi": "आशावान", "trans": "aashavaan" }
+  ]
+}

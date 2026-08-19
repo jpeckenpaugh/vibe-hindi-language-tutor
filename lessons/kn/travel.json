@@ -1,0 +1,26 @@
+{
+  "id": "travel",
+  "title": "Travel & Places",
+  "items": [
+    { "en": "Car", "kn": "ಕಾರು", "trans": "kaaru" },
+    { "en": "Bus", "kn": "ಬಸ್ಸು", "trans": "bassu" },
+    { "en": "Train", "kn": "ರೈಲು", "trans": "railu" },
+    { "en": "Airplane", "kn": "ವಿಮಾನ", "trans": "vimaana" },
+    { "en": "Bicycle", "kn": "ಸೈಕಲ್", "trans": "saikal" },
+    { "en": "Street", "kn": "ಬೀದಿ", "trans": "beedi" },
+    { "en": "Road", "kn": "ರಸ್ತೆ", "trans": "raste" },
+    { "en": "City", "kn": "ನಗರ", "trans": "nagara" },
+    { "en": "Village", "kn": "ಹಳ್ಳಿ", "trans": "halli" },
+    { "en": "Hotel", "kn": "ಹೋಟೆಲ್", "trans": "hotel" },
+    { "en": "Airport", "kn": "ವಿಮಾನ ನಿಲ್ದಾಣ", "trans": "vimaana nildhaana" },
+    { "en": "Station", "kn": "ನಿಲ್ದಾಣ", "trans": "nildhaana" },
+    { "en": "Ticket", "kn": "ಟಿಕೆಟ್", "trans": "tiket" },
+    { "en": "Baggage", "kn": "ಸಾಮಾನು", "trans": "saamaanu" },
+    { "en": "Map", "kn": "ನಕ್ಷೆ", "trans": "nakshe" },
+    { "en": "Journey", "kn": "ಪ್ರಯಾಣ", "trans": "prayaana" },
+    { "en": "Left", "kn": "ಎಡ", "trans": "eda" },
+    { "en": "Right", "kn": "ಬಲ", "trans": "bala" },
+    { "en": "Near", "kn": "ಹತ್ತಿರ", "trans": "hattira" },
+    { "en": "Far", "kn": "ದೂರ", "trans": "doora" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "adjectives",
+  "title": "Adjectives",
+  "items": [
+    { "en": "Big", "hi": "बड़ा", "trans": "bada" },
+    { "en": "Small", "hi": "छोटा", "trans": "chhota" },
+    { "en": "Tall", "hi": "लंबा", "trans": "lamba" },
+    { "en": "Short", "hi": "छोटा", "trans": "chhota" },
+    { "en": "Fat", "hi": "मोटा", "trans": "mota" },
+    { "en": "Thin", "hi": "पतला", "trans": "patla" },
+    { "en": "New", "hi": "नया", "trans": "naya" },
+    { "en": "Old", "hi": "पुराना", "trans": "purana" },
+    { "en": "Good", "hi": "अच्छा", "trans": "achha" },
+    { "en": "Bad", "hi": "बुरा", "trans": "bura" },
+    { "en": "Hot", "hi": "गरम", "trans": "garam" },
+    { "en": "Cold", "hi": "ठंडा", "trans": "thanda" },
+    { "en": "Sweet", "hi": "मीठा", "trans": "meetha" },
+    { "en": "Bitter", "hi": "कड़वा", "trans": "kadwa" },
+    { "en": "Beautiful", "hi": "सुंदर", "trans": "sundar" },
+    { "en": "Ugly", "hi": "बदसूरत", "trans": "badsurat" },
+    { "en": "Clean", "hi": "साफ़", "trans": "saaf" },
+    { "en": "Dirty", "hi": "गंदा", "trans": "ganda" },
+    { "en": "Fast", "hi": "तेज़", "trans": "tez" },
+    { "en": "Slow", "hi": "धीमा", "trans": "dheema" }
+  ]
+}

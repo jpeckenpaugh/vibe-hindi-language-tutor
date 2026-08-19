@@ -1,0 +1,26 @@
+{
+  "id": "colors",
+  "title": "Colors",
+  "items": [
+    { "en": "Red", "kn": "ಕೆಂಪು", "trans": "kempu" },
+    { "en": "Blue", "kn": "ನೀಲಿ", "trans": "neeli" },
+    { "en": "Yellow", "kn": "ಹಳದಿ", "trans": "haladi" },
+    { "en": "Green", "kn": "ಹಸಿರು", "trans": "hasiru" },
+    { "en": "Black", "kn": "ಕಪ್ಪು", "trans": "kappu" },
+    { "en": "White", "kn": "ಬಿಳಿ", "trans": "bili" },
+    { "en": "Orange", "kn": "ಕಿತ್ತಳೆ", "trans": "kittale" },
+    { "en": "Pink", "kn": "ಗುಲಾಬಿ", "trans": "gulaabi" },
+    { "en": "Purple", "kn": "ನೇರಳೆ", "trans": "nerale" },
+    { "en": "Brown", "kn": "ಕಂದು", "trans": "kandu" },
+    { "en": "Grey", "kn": "ಬೂದು", "trans": "boodu" },
+    { "en": "Gold", "kn": "ಚಿನ್ನ", "trans": "chinna" },
+    { "en": "Silver", "kn": "ಬೆಳ್ಳಿ", "trans": "belli" },
+    { "en": "Light", "kn": "ತಿಳಿ", "trans": "tili" },
+    { "en": "Dark", "kn": "ಗಾಢ", "trans": "gaadha" },
+    { "en": "Bright", "kn": "ಪ್ರಕಾಶಮಾನ", "trans": "prakashamaana" },
+    { "en": "Colourful", "kn": "ವರ್ಣರಂಜಿತ", "trans": "varnaranjita" },
+    { "en": "Sky blue", "kn": "ಆಕಾಶ ನೀಲಿ", "trans": "aakaasha neeli" },
+    { "en": "Maroon", "kn": "ಗಾಢ ಕೆಂಪು", "trans": "gaadha kempu" },
+    { "en": "Turquoise", "kn": "ವೈಡೂರ್ಯ", "trans": "vaidurya" }
+  ]
+}

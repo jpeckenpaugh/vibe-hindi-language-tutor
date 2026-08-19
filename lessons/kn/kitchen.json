@@ -1,0 +1,26 @@
+{
+  "id": "kitchen",
+  "title": "Kitchen & Cooking",
+  "items": [
+    { "en": "Stove", "kn": "ಒಲೆ", "trans": "ole" },
+    { "en": "Gas", "kn": "ಗ್ಯಾಸ್", "trans": "gyas" },
+    { "en": "Pot", "kn": "ಪಾತ್ರೆ", "trans": "paatre" },
+    { "en": "Pan", "kn": "ಬಾಣಲೆ", "trans": "baanale" },
+    { "en": "Ladle", "kn": "ಸೌಟು", "trans": "sautu" },
+    { "en": "Rice", "kn": "ಅಕ್ಕಿ", "trans": "akki" },
+    { "en": "Flour", "kn": "ಹಿಟ್ಟು", "trans": "hittu" },
+    { "en": "Oil", "kn": "ಎಣ್ಣೆ", "trans": "enne" },
+    { "en": "Ghee", "kn": "ತುಪ್ಪ", "trans": "tuppa" },
+    { "en": "Milk", "kn": "ಹಾಲು", "trans": "haalu" },
+    { "en": "Curd", "kn": "ಮೊಸರು", "trans": "mosaru" },
+    { "en": "Bread", "kn": "ರೊಟ್ಟಿ", "trans": "rotti" },
+    { "en": "Butter", "kn": "ಬೆಣ್ಣೆ", "trans": "benne" },
+    { "en": "Egg", "kn": "ಮೊಟ್ಟೆ", "trans": "motte" },
+    { "en": "Meat", "kn": "ಮಾಂಸ", "trans": "maamsa" },
+    { "en": "Chicken", "kn": "ಕೋಳಿ", "trans": "koli" },
+    { "en": "To cook", "kn": "ಅಡುಗೆ ಮಾಡು", "trans": "aduge maadu" },
+    { "en": "To boil", "kn": "ಕುದಿಸು", "trans": "kudisu" },
+    { "en": "To fry", "kn": "ಹುರಿ", "trans": "huri" },
+    { "en": "To cut", "kn": "ಕತ್ತರಿಸು", "trans": "kattarisu" }
+  ]
+}

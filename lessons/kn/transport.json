@@ -1,0 +1,26 @@
+{
+  "id": "transport",
+  "title": "Transport & Vehicles",
+  "items": [
+    { "en": "Car", "kn": "ಕಾರು", "trans": "kaaru" },
+    { "en": "Bus", "kn": "ಬಸ್ಸು", "trans": "bassu" },
+    { "en": "Train", "kn": "ರೈಲು", "trans": "railu" },
+    { "en": "Aeroplane", "kn": "ವಿಮಾನ", "trans": "vimaana" },
+    { "en": "Bicycle", "kn": "ಸೈಕಲ್", "trans": "saikal" },
+    { "en": "Motorbike", "kn": "ಮೋಟಾರ್ ಸೈಕಲ್", "trans": "motaar saikal" },
+    { "en": "Auto rickshaw", "kn": "ಆಟೋ", "trans": "aato" },
+    { "en": "Truck", "kn": "ಲಾರಿ", "trans": "laari" },
+    { "en": "Taxi", "kn": "ಟ್ಯಾಕ್ಸಿ", "trans": "tyaksi" },
+    { "en": "Boat", "kn": "ದೋಣಿ", "trans": "doni" },
+    { "en": "Ship", "kn": "ಹಡಗು", "trans": "hadagu" },
+    { "en": "Tractor", "kn": "ಟ್ರ್ಯಾಕ್ಟರ್", "trans": "tryaktar" },
+    { "en": "Helicopter", "kn": "ಹೆಲಿಕಾಪ್ಟರ್", "trans": "helikaaptar" },
+    { "en": "Road", "kn": "ರಸ್ತೆ", "trans": "raste" },
+    { "en": "Petrol", "kn": "ಪೆಟ್ರೋಲ್", "trans": "petrol" },
+    { "en": "Ticket", "kn": "ಟಿಕೆಟ್", "trans": "tiket" },
+    { "en": "Wheel", "kn": "ಚಕ್ರ", "trans": "chakra" },
+    { "en": "Speed", "kn": "ವೇಗ", "trans": "vega" },
+    { "en": "Journey", "kn": "ಪ್ರಯಾಣ", "trans": "prayaana" },
+    { "en": "Driver", "kn": "ಚಾಲಕ", "trans": "chaalaka" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "relationships",
+  "title": "Relationships & People",
+  "items": [
+    { "en": "Brother", "kn": "ಸಹೋದರ", "trans": "sahodara" },
+    { "en": "Sister", "kn": "ಸಹೋದರಿ", "trans": "sahodari" },
+    { "en": "Son", "kn": "ಮಗ", "trans": "maga" },
+    { "en": "Daughter", "kn": "ಮಗಳು", "trans": "magalu" },
+    { "en": "Grandfather", "kn": "ಅಜ್ಜ", "trans": "ajja" },
+    { "en": "Grandmother", "kn": "ಅಜ್ಜಿ", "trans": "ajji" },
+    { "en": "Uncle", "kn": "ಚಿಕ್ಕಪ್ಪ", "trans": "chikkappa" },
+    { "en": "Aunt", "kn": "ಚಿಕ್ಕಮ್ಮ", "trans": "chikkamma" },
+    { "en": "Cousin", "kn": "ಸೋದರಸಂಬಂಧಿ", "trans": "sodarasambandhi" },
+    { "en": "Nephew", "kn": "ಸೋದರಳಿಯ", "trans": "sodaraliya" },
+    { "en": "Niece", "kn": "ಸೋದರ ಮಗಳು", "trans": "sodara magalu" },
+    { "en": "Husband", "kn": "ಪತಿ", "trans": "pathi" },
+    { "en": "Wife", "kn": "ಪತ್ನಿ", "trans": "pathni" },
+    { "en": "In-law", "kn": "ಸಂಬಂಧಿ", "trans": "sambandhi" },
+    { "en": "Guest", "kn": "ಅತಿಥಿ", "trans": "athithi" },
+    { "en": "Neighbour", "kn": "ನೆರೆಯವರು", "trans": "nereyavaru" },
+    { "en": "Stranger", "kn": "ಅಪರಿಚಿತ", "trans": "aparichita" },
+    { "en": "Relative", "kn": "ಸಂಬಂಧಿ", "trans": "sambandhi" },
+    { "en": "Elder", "kn": "ಹಿರಿಯ", "trans": "hiriya" },
+    { "en": "Younger", "kn": "ಕಿರಿಯ", "trans": "kiriya" }
+  ]
+}

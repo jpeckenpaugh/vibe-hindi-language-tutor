@@ -1,143 +1,76 @@
-const LESSONS = [
-  {
-    id: "basics",
-    title: "Greetings & Basics",
-    items: [
-      { en: "Hello", hi: "नमस्ते", trans: "namaste" },
-      { en: "Goodbye", hi: "अलविदा", trans: "alvida" },
-      { en: "Thank you", hi: "धन्यवाद", trans: "dhanyavaad" },
-      { en: "Please", hi: "कृपया", trans: "kripya" },
-      { en: "Yes", hi: "हाँ", trans: "haan" },
-      { en: "No", hi: "नहीं", trans: "nahin" },
-      { en: "Water", hi: "पानी", trans: "paani" },
-      { en: "Food", hi: "खाना", trans: "khaana" },
-      { en: "House", hi: "घर", trans: "ghar" },
-      { en: "School", hi: "विद्यालय", trans: "vidyalaya" },
-      { en: "Friend", hi: "दोस्त", trans: "dost" },
-      { en: "Mother", hi: "माँ", trans: "maan" },
-      { en: "Father", hi: "पिता", trans: "pita" },
-      { en: "Morning", hi: "सुबह", trans: "subah" },
-      { en: "Night", hi: "रात", trans: "raat" },
-      { en: "Book", hi: "किताब", trans: "kitaab" },
-      { en: "Love", hi: "प्यार", trans: "pyaar" },
-      { en: "Sun", hi: "सूरज", trans: "sooraj" },
-      { en: "Money", hi: "पैसा", trans: "paisa" },
-      { en: "Happy", hi: "खुश", trans: "khush" }
-    ]
-  },
-  {
-    id: "food",
-    title: "Food & Drink",
-    items: [
-      { en: "Apple", hi: "सेब", trans: "seb" },
-      { en: "Bread", hi: "रोटी", trans: "roti" },
-      { en: "Milk", hi: "दूध", trans: "doodh" },
-      { en: "Tea", hi: "चाय", trans: "chaay" },
-      { en: "Rice", hi: "चावल", trans: "chaaval" },
-      { en: "Sugar", hi: "चीनी", trans: "cheeni" },
-      { en: "Salt", hi: "नमक", trans: "namak" },
-      { en: "Egg", hi: "अंडा", trans: "anda" },
-      { en: "Meat", hi: "मांस", trans: "maans" },
-      { en: "Fruit", hi: "फल", trans: "phal" },
-      { en: "Vegetable", hi: "सब्ज़ी", trans: "sabzi" },
-      { en: "Breakfast", hi: "नाश्ता", trans: "naashta" },
-      { en: "Lunch", hi: "दोपहर का भोजन", trans: "dopahar ka bhojan" },
-      { en: "Dinner", hi: "रात का खाना", trans: "raat ka khaana" },
-      { en: "Sweet", hi: "मीठा", trans: "meetha" },
-      { en: "Spicy", hi: "तीखा", trans: "teekha" },
-      { en: "Hungry", hi: "भूखा", trans: "bhookha" },
-      { en: "Thirsty", hi: "प्यासा", trans: "pyaasa" },
-      { en: "Coffee", hi: "कॉफ़ी", trans: "koffee" },
-      { en: "Restaurant", hi: "रेस्तरां", trans: "restaraant" }
-    ]
-  },
-  {
-    id: "family",
-    title: "Family & People",
-    items: [
-      { en: "Brother", hi: "भाई", trans: "bhai" },
-      { en: "Sister", hi: "बहन", trans: "bahan" },
-      { en: "Son", hi: "बेटा", trans: "beta" },
-      { en: "Daughter", hi: "बेटी", trans: "beti" },
-      { en: "Grandmother", hi: "दादी", trans: "daadi" },
-      { en: "Grandfather", hi: "दादा", trans: "daada" },
-      { en: "Uncle", hi: "चाचा", trans: "chacha" },
-      { en: "Aunt", hi: "चाची", trans: "chachi" },
-      { en: "Husband", hi: "पति", trans: "pati" },
-      { en: "Wife", hi: "पत्नी", trans: "patni" },
-      { en: "Child", hi: "बच्चा", trans: "bachcha" },
-      { en: "Man", hi: "आदमी", trans: "aadmi" },
-      { en: "Woman", hi: "औरत", trans: "aurat" },
-      { en: "Boy", hi: "लड़का", trans: "ladka" },
-      { en: "Girl", hi: "लड़की", trans: "ladki" },
-      { en: "People", hi: "लोग", trans: "log" },
-      { en: "Neighbor", hi: "पड़ोसी", trans: "padosi" },
-      { en: "Teacher", hi: "शिक्षक", trans: "shikshak" },
-      { en: "Doctor", hi: "डॉक्टर", trans: "doctor" },
-      { en: "Family", hi: "परिवार", trans: "parivaar" }
-    ]
-  },
-  {
-    id: "travel",
-    title: "Travel & Places",
-    items: [
-      { en: "Car", hi: "कार", trans: "car" },
-      { en: "Bus", hi: "बस", trans: "bus" },
-      { en: "Train", hi: "ट्रेन", trans: "train" },
-      { en: "Airplane", hi: "हवाई जहाज़", trans: "hawaai jahaaz" },
-      { en: "Bicycle", hi: "साइकिल", trans: "saikil" },
-      { en: "Street", hi: "सड़क", trans: "sadak" },
-      { en: "Road", hi: "रास्ता", trans: "raasta" },
-      { en: "City", hi: "शहर", trans: "shehar" },
-      { en: "Village", hi: "गाँव", trans: "gaon" },
-      { en: "Hotel", hi: "होटल", trans: "hotel" },
-      { en: "Airport", hi: "हवाई अड्डा", trans: "hawaai adda" },
-      { en: "Station", hi: "स्टेशन", trans: "station" },
-      { en: "Ticket", hi: "टिकट", trans: "ticket" },
-      { en: "Baggage", hi: "सामान", trans: "saamaan" },
-      { en: "Map", hi: "नक्शा", trans: "naksha" },
-      { en: "Journey", hi: "यात्रा", trans: "yaatra" },
-      { en: "Left", hi: "बायाँ", trans: "baayaan" },
-      { en: "Right", hi: "दायाँ", trans: "daayaan" },
-      { en: "Near", hi: "पास", trans: "paas" },
-      { en: "Far", hi: "दूर", trans: "door" }
-    ]
-  },
-  {
-    id: "daily",
-    title: "Daily Life",
-    items: [
-      { en: "Time", hi: "समय", trans: "samay" },
-      { en: "Day", hi: "दिन", trans: "din" },
-      { en: "Week", hi: "हफ़्ता", trans: "hafta" },
-      { en: "Month", hi: "महीना", trans: "mahina" },
-      { en: "Year", hi: "साल", trans: "saal" },
-      { en: "Work", hi: "काम", trans: "kaam" },
-      { en: "Sleep", hi: "नींद", trans: "neend" },
-      { en: "Health", hi: "स्वास्थ्य", trans: "swasthya" },
-      { en: "Body", hi: "शरीर", trans: "shareer" },
-      { en: "Hand", hi: "हाथ", trans: "haath" },
-      { en: "Head", hi: "सिर", trans: "sir" },
-      { en: "Eye", hi: "आँख", trans: "aankh" },
-      { en: "Ear", hi: "कान", trans: "kaan" },
-      { en: "Heart", hi: "दिल", trans: "dil" },
-      { en: "Foot", hi: "पैर", trans: "pair" },
-      { en: "Home", hi: "मकान", trans: "makaan" },
-      { en: "Door", hi: "दरवाज़ा", trans: "darwaaza" },
-      { en: "Window", hi: "खिड़की", trans: "khidki" },
-      { en: "Chair", hi: "कुर्सी", trans: "kursi" },
-      { en: "Table", hi: "मेज़", trans: "mez" }
-    ]
-  }
+const LANGUAGES = {
+  hi: { name: "Hindi", label: "हिंदी", field: "hi", tts: "hi-IN" },
+  kn: { name: "Kannada", label: "ಕನ್ನಡ", field: "kn", tts: "kn-IN" }
+};
+const LESSON_FILES = [
+  "basics", "food", "family", "travel", "daily",
+  "numbers", "time", "body", "animals", "fruits",
+  "household", "jobs", "verbs", "adjectives", "weather",
+  "places", "clothing", "shopping", "emotions", "phrases",
+  "colors", "directions", "education", "festivals", "health",
+  "kitchen", "money", "music", "opposites", "questionwords",
+  "relationships", "spices", "sports", "technology", "transport"
 ];
+let LESSONS = [];
+
+async function loadLessons(lang) {
+  const prefix = lang === "hi" ? "lessons/" : "lessons/kn/";
+  LESSONS = await Promise.all(
+    LESSON_FILES.map(async id => {
+      const res = await fetch(`${prefix}${id}.json`);
+      if (!res.ok) throw new Error(`Failed to load lesson: ${id}`);
+      return res.json();
+    })
+  );
+}
 
 const $ = (id) => document.getElementById(id);
 const STORAGE_KEY = "langTutorProgress";
 const NAME_KEY = "langTutorStudentName";
+const LANG_KEY = "langTutorLanguage";
+const SPEAK_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
+
+/* ---- Language helpers ---- */
+function langName() { return LANGUAGES[currentLang].name; }
+function langLabel() { return LANGUAGES[currentLang].label; }
+function langField() { return LANGUAGES[currentLang].field; }
+function langTts() { return LANGUAGES[currentLang].tts; }
+function totalWords() { return LESSONS.reduce((sum, l) => sum + l.items.length, 0); }
+
+/* ---- Text to speech (Web Speech API) ---- */
+let cachedVoices = [];
+function loadVoices() {
+  if ("speechSynthesis" in window) cachedVoices = speechSynthesis.getVoices();
+}
+if ("speechSynthesis" in window) {
+  loadVoices();
+  speechSynthesis.onvoiceschanged = loadVoices;
+}
+function pickVoice(lang) {
+  const exact = cachedVoices.find(v => v.lang.toLowerCase() === lang.toLowerCase());
+  if (exact) return exact;
+  const prefix = lang.split("-")[0].toLowerCase();
+  return cachedVoices.find(v => v.lang.toLowerCase().startsWith(prefix));
+}
+function speak(text, lang) {
+  if (!("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = lang;
+  const voice = pickVoice(lang);
+  if (voice) u.voice = voice;
+  u.rate = 0.95;
+  speechSynthesis.speak(u);
+}
 
 /* ---- Title screen ---- */
 function setGreeting(name) {
-  $("subtitle").textContent = `Welcome, ${name} · 5 lessons · 100 essential vocabulary words`;
+  $("subtitle").textContent = `Welcome, ${name} · ${LESSONS.length} lessons · ${totalWords()} essential vocabulary words`;
+}
+function setAppTitles() {
+  $("appLangLabel").textContent = langLabel();
+  $("titleLangLabel").textContent = langLabel();
+  $("titleTagline").textContent = `Learn ${totalWords()} essential vocabulary words across ${LESSONS.length} lessons`;
 }
 function enterApp() {
   $("titleScreen").classList.add("hidden");
@@ -165,7 +98,8 @@ $("aboutModal").addEventListener("click", e => {
 });
 
 /* ---- State ---- */
-let currentLesson = LESSONS[0];
+let currentLang = (localStorage.getItem(LANG_KEY) && LANGUAGES[localStorage.getItem(LANG_KEY)]) ? localStorage.getItem(LANG_KEY) : "hi";
+let currentLesson = null;
 let fcIndex = 0;
 let quizQuestions = [], quizIndex = 0, quizScore = 0, answered = false;
 let progress = loadProgress();
@@ -174,17 +108,36 @@ let progress = loadProgress();
 function loadProgress() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? JSON.parse(raw) : defaultProgress();
+    const p = raw ? JSON.parse(raw) : defaultProgress();
+    return migrateProgress(p);
   } catch (e) {
     return defaultProgress();
   }
 }
 function defaultProgress() {
   return {
-    streak: { current: 0, longest: 0, lastDate: null },
+    streaks: {
+      hi: { current: 0, longest: 0, lastDate: null },
+      kn: { current: 0, longest: 0, lastDate: null }
+    },
     history: [],
     mastery: {}
   };
+}
+function migrateProgress(p) {
+  if (p.streak && !p.streaks) {
+    p.streaks = { hi: p.streak, kn: { current: 0, longest: 0, lastDate: null } };
+    delete p.streak;
+  }
+  if (!p.streaks) {
+    p.streaks = {
+      hi: { current: 0, longest: 0, lastDate: null },
+      kn: { current: 0, longest: 0, lastDate: null }
+    };
+  }
+  if (!p.history) p.history = [];
+  if (!p.mastery) p.mastery = {};
+  return p;
 }
 function saveProgress() {
   try {
@@ -200,7 +153,7 @@ function yesterdayStr() {
   d.setDate(d.getDate() - 1);
   return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 }
-function wordKey(en) { return `${currentLesson.id}:${en}`; }
+function wordKey(en) { return `${currentLang}:${currentLesson.id}:${en}`; }
 function masterPct(en) {
   const m = progress.mastery[wordKey(en)];
   return m && m.attempts ? Math.round((m.correct / m.attempts) * 100) : 0;
@@ -215,17 +168,18 @@ function recordAnswer(en, correct) {
 }
 function recordQuiz(score, total) {
   const today = todayStr();
-  const last = progress.streak.lastDate;
+  const streak = progress.streaks[currentLang];
+  const last = streak.lastDate;
   if (last === today) {
     // already active today
   } else if (last === yesterdayStr()) {
-    progress.streak.current++;
+    streak.current++;
   } else {
-    progress.streak.current = 1;
+    streak.current = 1;
   }
-  progress.streak.longest = Math.max(progress.streak.longest, progress.streak.current);
-  progress.streak.lastDate = today;
-  progress.history.push({ date: today, lesson: currentLesson.id, score, total });
+  streak.longest = Math.max(streak.longest, streak.current);
+  streak.lastDate = today;
+  progress.history.push({ date: today, lang: currentLang, lesson: currentLesson.id, score, total });
   if (progress.history.length > 200) progress.history = progress.history.slice(-200);
   saveProgress();
 }
@@ -252,6 +206,40 @@ function switchLesson(id) {
 }
 $("lessonSelect").addEventListener("change", e => switchLesson(e.target.value));
 
+/* ---- Language switching ---- */
+function renderLanguageSelects() {
+  ["langSelect", "titleLangSelect"].forEach(id => {
+    const el = $(id);
+    if (el) el.value = currentLang;
+  });
+}
+async function switchLanguage(lang) {
+  if (!LANGUAGES[lang] || lang === currentLang) { renderLanguageSelects(); return; }
+  currentLang = lang;
+  localStorage.setItem(LANG_KEY, lang);
+  try {
+    await loadLessons(lang);
+  } catch (e) {
+    console.error(e);
+    return;
+  }
+  currentLesson = LESSONS[0];
+  fcIndex = 0;
+  renderLanguageSelects();
+  renderLessonSelect();
+  renderFlashcard();
+  renderGlossary();
+  resetQuizScreen();
+  renderDashboard();
+  setAppTitles();
+  const name = localStorage.getItem(NAME_KEY) || "";
+  if (name) setGreeting(name);
+}
+["langSelect", "titleLangSelect"].forEach(id => {
+  const el = $(id);
+  if (el) el.addEventListener("change", e => switchLanguage(e.target.value));
+});
+
 /* ---- Tabs ---- */
 document.querySelectorAll(".tab").forEach(tab => {
   tab.addEventListener("click", () => {
@@ -270,13 +258,28 @@ function renderFlashcard() {
   const item = items[fcIndex];
   $("fcLessonLabel").textContent = currentLesson.title;
   $("fcWord").textContent = item.en;
-  $("fcHi").textContent = item.hi;
+  $("fcHi").textContent = item[langField()];
   $("fcTrans").textContent = `(${item.trans})`;
   $("fcCounter").textContent = `${fcIndex + 1} / ${items.length}`;
   $("flashcardInner").classList.remove("flipped");
 }
-$("flipBtn").addEventListener("click", () => $("flashcardInner").classList.toggle("flipped"));
-$("flashcardInner").addEventListener("click", () => $("flashcardInner").classList.toggle("flipped"));
+function toggleFlip() {
+  const inner = $("flashcardInner");
+  inner.classList.toggle("flipped");
+  if (inner.classList.contains("flipped")) {
+    speak(currentLesson.items[fcIndex][langField()], langTts());
+  }
+}
+$("flipBtn").addEventListener("click", toggleFlip);
+$("flashcardInner").addEventListener("click", toggleFlip);
+$("speakEn").addEventListener("click", e => {
+  e.stopPropagation();
+  speak(currentLesson.items[fcIndex].en, "en-US");
+});
+$("speakHi").addEventListener("click", e => {
+  e.stopPropagation();
+  speak(currentLesson.items[fcIndex][langField()], langTts());
+});
 $("prevBtn").addEventListener("click", () => {
   fcIndex = (fcIndex - 1 + currentLesson.items.length) % currentLesson.items.length;
   renderFlashcard();
@@ -299,7 +302,7 @@ function resetQuizScreen() {
   $("quizStart").style.display = "block";
   $("quizActive").style.display = "none";
   $("quizResult").style.display = "none";
-  $("quizStartSub").textContent = `${currentLesson.items.length} questions — pick the correct Hindi translation.`;
+  $("quizStartSub").textContent = `${currentLesson.items.length} questions — pick the correct ${langName()} translation.`;
 }
 function startQuiz() {
   quizQuestions = shuffle([...currentLesson.items]);
@@ -315,7 +318,7 @@ function showQuestion() {
   const item = quizQuestions[quizIndex];
   $("qLessonLabel").textContent = currentLesson.title;
   $("qWord").textContent = item.en;
-  $("qSub").textContent = `Choose the Hindi translation (${quizIndex + 1} of ${quizQuestions.length})`;
+  $("qSub").textContent = `Choose the ${langName()} translation (${quizIndex + 1} of ${quizQuestions.length})`;
   $("qCounter").textContent = `Score: ${quizScore}`;
 
   const others = currentLesson.items.filter(v => v.en !== item.en);
@@ -325,7 +328,7 @@ function showQuestion() {
   options.forEach(opt => {
     const b = document.createElement("button");
     b.className = "option";
-    b.textContent = opt.hi;
+    b.textContent = opt[langField()];
     b.addEventListener("click", () => answer(opt, item, b));
     optsEl.appendChild(b);
   });
@@ -341,7 +344,7 @@ function answer(selected, correct, btnEl) {
   } else {
     btnEl.classList.add("wrong");
     document.querySelectorAll("#qOptions .option").forEach(b => {
-      if (b.textContent === correct.hi) b.classList.add("correct");
+      if (b.textContent === correct[langField()]) b.classList.add("correct");
     });
   }
   updateScoreBar();
@@ -370,6 +373,7 @@ function endQuiz() {
 }
 $("startQuizBtn").addEventListener("click", startQuiz);
 $("retryQuizBtn").addEventListener("click", startQuiz);
+$("qSpeak").addEventListener("click", () => speak(quizQuestions[quizIndex].en, "en-US"));
 
 /* ---- Glossary ---- */
 function renderGlossary() {
@@ -379,7 +383,7 @@ function renderGlossary() {
   list.innerHTML = "";
   const items = currentLesson.items.filter(v =>
     v.en.toLowerCase().includes(filter.toLowerCase()) ||
-    v.hi.includes(filter) ||
+    v[langField()].includes(filter) ||
     v.trans.toLowerCase().includes(filter.toLowerCase())
   );
   items.forEach(v => {
@@ -392,14 +396,20 @@ function renderGlossary() {
     hiCol.style.textAlign = "right";
     const hi = document.createElement("div");
     hi.className = "glossary-hi";
-    hi.textContent = v.hi;
+    hi.textContent = v[langField()];
     const trans = document.createElement("div");
     trans.className = "glossary-trans";
     trans.textContent = `(${v.trans})`;
     hiCol.appendChild(hi);
     hiCol.appendChild(trans);
+    const spk = document.createElement("button");
+    spk.className = "speak";
+    spk.setAttribute("aria-label", `Pronounce ${v.en}`);
+    spk.innerHTML = SPEAK_ICON;
+    spk.addEventListener("click", () => speak(v[langField()], langTts()));
     div.appendChild(en);
     div.appendChild(hiCol);
+    div.appendChild(spk);
     list.appendChild(div);
   });
 }
@@ -407,22 +417,23 @@ $("searchInput").addEventListener("input", renderGlossary);
 
 /* ---- Dashboard ---- */
 function renderDashboard() {
-  const s = progress.streak;
-  $("statStreak").textContent = s.current;
-  $("statLongest").textContent = s.longest;
-  $("statQuizzes").textContent = progress.history.length;
+  const streak = progress.streaks[currentLang];
+  const history = progress.history.filter(h => (h.lang || "hi") === currentLang);
+  $("statStreak").textContent = streak.current;
+  $("statLongest").textContent = streak.longest;
+  $("statQuizzes").textContent = history.length;
 
-  const totalScore = progress.history.reduce((sum, h) => sum + h.score, 0);
-  const totalQ = progress.history.reduce((sum, h) => sum + h.total, 0);
+  const totalScore = history.reduce((sum, h) => sum + h.score, 0);
+  const totalQ = history.reduce((sum, h) => sum + h.total, 0);
   $("statAvg").textContent = totalQ ? `${Math.round((totalScore / totalQ) * 100)}%` : "0%";
 
-  renderChart();
+  renderChart(history);
   renderMastery();
 }
-function renderChart() {
+function renderChart(history) {
   const chart = $("scoreChart");
   chart.innerHTML = "";
-  const recent = progress.history.slice(-14);
+  const recent = history.slice(-14);
   if (!recent.length) {
     const div = document.createElement("div");
     div.className = "chart-empty";
@@ -485,8 +496,22 @@ $("resetProgressBtn").addEventListener("click", () => {
 });
 
 /* ---- Init ---- */
-renderLessonSelect();
-renderFlashcard();
-renderGlossary();
-renderDashboard();
-showTitleScreen();
+async function init() {
+  try {
+    await loadLessons(currentLang);
+  } catch (e) {
+    console.error(e);
+    $("subtitle").textContent = "Failed to load lessons. Make sure the server is running.";
+    showTitleScreen();
+    return;
+  }
+  currentLesson = LESSONS[0];
+  renderLanguageSelects();
+  renderLessonSelect();
+  renderFlashcard();
+  renderGlossary();
+  renderDashboard();
+  setAppTitles();
+  showTitleScreen();
+}
+init();

@@ -1,0 +1,26 @@
+{
+  "id": "directions",
+  "title": "Directions & Positions",
+  "items": [
+    { "en": "Here", "hi": "यहाँ", "trans": "yahaan" },
+    { "en": "There", "hi": "वहाँ", "trans": "wahaan" },
+    { "en": "Left", "hi": "बायाँ", "trans": "baayan" },
+    { "en": "Right", "hi": "दायाँ", "trans": "daayan" },
+    { "en": "Straight", "hi": "सीधा", "trans": "seedha" },
+    { "en": "Up", "hi": "ऊपर", "trans": "oopar" },
+    { "en": "Down", "hi": "नीचे", "trans": "neeche" },
+    { "en": "Inside", "hi": "अंदर", "trans": "andar" },
+    { "en": "Outside", "hi": "बाहर", "trans": "baahar" },
+    { "en": "Near", "hi": "पास", "trans": "paas" },
+    { "en": "Far", "hi": "दूर", "trans": "door" },
+    { "en": "North", "hi": "उत्तर", "trans": "uttar" },
+    { "en": "South", "hi": "दक्षिण", "trans": "dakshin" },
+    { "en": "East", "hi": "पूर्व", "trans": "poorv" },
+    { "en": "West", "hi": "पश्चिम", "trans": "pashchim" },
+    { "en": "Ahead", "hi": "आगे", "trans": "aage" },
+    { "en": "Behind", "hi": "पीछे", "trans": "peeche" },
+    { "en": "Above", "hi": "ऊपर", "trans": "oopar" },
+    { "en": "Below", "hi": "नीचे", "trans": "neeche" },
+    { "en": "Beside", "hi": "बगल में", "trans": "bagal mein" }
+  ]
+}

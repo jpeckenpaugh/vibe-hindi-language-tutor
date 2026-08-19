@@ -1,0 +1,26 @@
+{
+  "id": "opposites",
+  "title": "Opposites",
+  "items": [
+    { "en": "Open", "kn": "ತೆರೆದ", "trans": "tereda" },
+    { "en": "Closed", "kn": "ಮುಚ್ಚಿದ", "trans": "muchchida" },
+    { "en": "Full", "kn": "ತುಂಬಿದ", "trans": "tumbida" },
+    { "en": "Empty", "kn": "ಖಾಲಿ", "trans": "khaali" },
+    { "en": "Near", "kn": "ಹತ್ತಿರ", "trans": "hattira" },
+    { "en": "Far", "kn": "ದೂರ", "trans": "doora" },
+    { "en": "Heavy", "kn": "ಭಾರ", "trans": "bhaara" },
+    { "en": "Light", "kn": "ಹಗುರ", "trans": "hagura" },
+    { "en": "Wide", "kn": "ಅಗಲ", "trans": "agala" },
+    { "en": "Narrow", "kn": "ಕಿರಿದಾದ", "trans": "kiridaada" },
+    { "en": "Rich", "kn": "ಶ್ರೀಮಂತ", "trans": "shreemanta" },
+    { "en": "Poor", "kn": "ಬಡ", "trans": "bada" },
+    { "en": "Easy", "kn": "ಸುಲಭ", "trans": "sulabha" },
+    { "en": "Difficult", "kn": "ಕಷ್ಟ", "trans": "kashta" },
+    { "en": "Strong", "kn": "ಬಲಶಾಲಿ", "trans": "balashaali" },
+    { "en": "Weak", "kn": "ದುರ್ಬಲ", "trans": "durbala" },
+    { "en": "First", "kn": "ಮೊದಲ", "trans": "modala" },
+    { "en": "Last", "kn": "ಕೊನೆಯ", "trans": "koneya" },
+    { "en": "Young", "kn": "ಯುವ", "trans": "yuva" },
+    { "en": "Old", "kn": "ಹಳೆಯ", "trans": "haleya" }
+  ]
+}

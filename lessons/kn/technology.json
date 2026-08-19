@@ -1,0 +1,26 @@
+{
+  "id": "technology",
+  "title": "Technology & Devices",
+  "items": [
+    { "en": "Computer", "kn": "ಕಂಪ್ಯೂಟರ್", "trans": "kampyootar" },
+    { "en": "Laptop", "kn": "ಲ್ಯಾಪ್ಟಾಪ್", "trans": "lyaaptap" },
+    { "en": "Mobile phone", "kn": "ಮೊಬೈಲ್", "trans": "mobail" },
+    { "en": "Television", "kn": "ದೂರದರ್ಶನ", "trans": "dooradarshana" },
+    { "en": "Radio", "kn": "ರೇಡಿಯೋ", "trans": "rediyo" },
+    { "en": "Camera", "kn": "ಕ್ಯಾಮೆರಾ", "trans": "kyamera" },
+    { "en": "Internet", "kn": "ಇಂಟರ್ನೆಟ್", "trans": "internet" },
+    { "en": "Email", "kn": "ಇಮೇಲ್", "trans": "imel" },
+    { "en": "Message", "kn": "ಸಂದೇಶ", "trans": "sandeesha" },
+    { "en": "Keyboard", "kn": "ಕೀಬೋರ್ಡ್", "trans": "keebord" },
+    { "en": "Mouse", "kn": "ಮೌಸ್", "trans": "maus" },
+    { "en": "Screen", "kn": "ಪರದೆ", "trans": "parade" },
+    { "en": "Battery", "kn": "ಬ್ಯಾಟರಿ", "trans": "byatari" },
+    { "en": "Charger", "kn": "ಚಾರ್ಜರ್", "trans": "chaarjar" },
+    { "en": "Photo", "kn": "ಫೋಟೋ", "trans": "photo" },
+    { "en": "Video", "kn": "ವೀಡಿಯೊ", "trans": "veediyo" },
+    { "en": "Music", "kn": "ಸಂಗೀತ", "trans": "sangeetha" },
+    { "en": "Application", "kn": "ಅಪ್ಲಿಕೇಶನ್", "trans": "aplikeshan" },
+    { "en": "Website", "kn": "ವೆಬ್ಸೈಟ್", "trans": "websait" },
+    { "en": "Password", "kn": "ಗುಪ್ತಪದ", "trans": "guptapada" }
+  ]
+}

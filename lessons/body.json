@@ -1,0 +1,26 @@
+{
+  "id": "body",
+  "title": "Body Parts",
+  "items": [
+    { "en": "Head", "hi": "सिर", "trans": "sir" },
+    { "en": "Hair", "hi": "बाल", "trans": "baal" },
+    { "en": "Face", "hi": "चेहरा", "trans": "chehra" },
+    { "en": "Eye", "hi": "आँख", "trans": "aankh" },
+    { "en": "Ear", "hi": "कान", "trans": "kaan" },
+    { "en": "Nose", "hi": "नाक", "trans": "naak" },
+    { "en": "Mouth", "hi": "मुँह", "trans": "munh" },
+    { "en": "Tooth", "hi": "दाँत", "trans": "daant" },
+    { "en": "Tongue", "hi": "जीभ", "trans": "jeebh" },
+    { "en": "Neck", "hi": "गर्दन", "trans": "gardan" },
+    { "en": "Shoulder", "hi": "कंधा", "trans": "kandha" },
+    { "en": "Arm", "hi": "बाज़ू", "trans": "baazoo" },
+    { "en": "Hand", "hi": "हाथ", "trans": "haath" },
+    { "en": "Finger", "hi": "उँगली", "trans": "ungli" },
+    { "en": "Leg", "hi": "टाँग", "trans": "taang" },
+    { "en": "Knee", "hi": "घुटना", "trans": "ghutna" },
+    { "en": "Foot", "hi": "पैर", "trans": "pair" },
+    { "en": "Heart", "hi": "दिल", "trans": "dil" },
+    { "en": "Belly", "hi": "पेट", "trans": "pet" },
+    { "en": "Back", "hi": "पीठ", "trans": "peeth" }
+  ]
+}

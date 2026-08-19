@@ -1,0 +1,26 @@
+{
+  "id": "daily",
+  "title": "Daily Life",
+  "items": [
+    { "en": "Time", "hi": "समय", "trans": "samay" },
+    { "en": "Day", "hi": "दिन", "trans": "din" },
+    { "en": "Week", "hi": "हफ़्ता", "trans": "hafta" },
+    { "en": "Month", "hi": "महीना", "trans": "mahina" },
+    { "en": "Year", "hi": "साल", "trans": "saal" },
+    { "en": "Work", "hi": "काम", "trans": "kaam" },
+    { "en": "Sleep", "hi": "नींद", "trans": "neend" },
+    { "en": "Health", "hi": "स्वास्थ्य", "trans": "swasthya" },
+    { "en": "Body", "hi": "शरीर", "trans": "shareer" },
+    { "en": "Hand", "hi": "हाथ", "trans": "haath" },
+    { "en": "Head", "hi": "सिर", "trans": "sir" },
+    { "en": "Eye", "hi": "आँख", "trans": "aankh" },
+    { "en": "Ear", "hi": "कान", "trans": "kaan" },
+    { "en": "Heart", "hi": "दिल", "trans": "dil" },
+    { "en": "Foot", "hi": "पैर", "trans": "pair" },
+    { "en": "Home", "hi": "मकान", "trans": "makaan" },
+    { "en": "Door", "hi": "दरवाज़ा", "trans": "darwaaza" },
+    { "en": "Window", "hi": "खिड़की", "trans": "khidki" },
+    { "en": "Chair", "hi": "कुर्सी", "trans": "kursi" },
+    { "en": "Table", "hi": "मेज़", "trans": "mez" }
+  ]
+}

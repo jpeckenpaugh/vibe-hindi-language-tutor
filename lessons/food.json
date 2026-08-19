@@ -1,0 +1,26 @@
+{
+  "id": "food",
+  "title": "Food & Drink",
+  "items": [
+    { "en": "Apple", "hi": "सेब", "trans": "seb" },
+    { "en": "Bread", "hi": "रोटी", "trans": "roti" },
+    { "en": "Milk", "hi": "दूध", "trans": "doodh" },
+    { "en": "Tea", "hi": "चाय", "trans": "chaay" },
+    { "en": "Rice", "hi": "चावल", "trans": "chaaval" },
+    { "en": "Sugar", "hi": "चीनी", "trans": "cheeni" },
+    { "en": "Salt", "hi": "नमक", "trans": "namak" },
+    { "en": "Egg", "hi": "अंडा", "trans": "anda" },
+    { "en": "Meat", "hi": "मांस", "trans": "maans" },
+    { "en": "Fruit", "hi": "फल", "trans": "phal" },
+    { "en": "Vegetable", "hi": "सब्ज़ी", "trans": "sabzi" },
+    { "en": "Breakfast", "hi": "नाश्ता", "trans": "naashta" },
+    { "en": "Lunch", "hi": "दोपहर का भोजन", "trans": "dopahar ka bhojan" },
+    { "en": "Dinner", "hi": "रात का खाना", "trans": "raat ka khaana" },
+    { "en": "Sweet", "hi": "मीठा", "trans": "meetha" },
+    { "en": "Spicy", "hi": "तीखा", "trans": "teekha" },
+    { "en": "Hungry", "hi": "भूखा", "trans": "bhookha" },
+    { "en": "Thirsty", "hi": "प्यासा", "trans": "pyaasa" },
+    { "en": "Coffee", "hi": "कॉफ़ी", "trans": "koffee" },
+    { "en": "Restaurant", "hi": "रेस्तरां", "trans": "restaraant" }
+  ]
+}

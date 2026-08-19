@@ -1,0 +1,26 @@
+{
+  "id": "animals",
+  "title": "Animals",
+  "items": [
+    { "en": "Dog", "kn": "ನಾಯಿ", "trans": "naayi" },
+    { "en": "Cat", "kn": "ಬೆಕ್ಕು", "trans": "bekku" },
+    { "en": "Cow", "kn": "ಹಸು", "trans": "hasu" },
+    { "en": "Bull", "kn": "ಎತ್ತು", "trans": "ettu" },
+    { "en": "Horse", "kn": "ಕುದುರೆ", "trans": "kudure" },
+    { "en": "Elephant", "kn": "ಆನೆ", "trans": "aane" },
+    { "en": "Lion", "kn": "ಸಿಂಹ", "trans": "simha" },
+    { "en": "Tiger", "kn": "ಹುಲಿ", "trans": "huli" },
+    { "en": "Bear", "kn": "ಕರಡಿ", "trans": "karadi" },
+    { "en": "Monkey", "kn": "ಕೋತಿ", "trans": "koti" },
+    { "en": "Bird", "kn": "ಹಕ್ಕಿ", "trans": "hakki" },
+    { "en": "Crow", "kn": "ಕಾಗೆ", "trans": "kaage" },
+    { "en": "Fish", "kn": "ಮೀನು", "trans": "meenu" },
+    { "en": "Snake", "kn": "ಹಾವು", "trans": "haavu" },
+    { "en": "Rat", "kn": "ಇಲಿ", "trans": "ili" },
+    { "en": "Rabbit", "kn": "ಮೊಲ", "trans": "mola" },
+    { "en": "Duck", "kn": "ಬಾತುಕೋಳಿ", "trans": "baathukoli" },
+    { "en": "Goat", "kn": "ಮೇಕೆ", "trans": "meke" },
+    { "en": "Donkey", "kn": "ಕತ್ತೆ", "trans": "katte" },
+    { "en": "Hen", "kn": "ಕೋಳಿ", "trans": "koli" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "travel",
+  "title": "Travel & Places",
+  "items": [
+    { "en": "Car", "hi": "कार", "trans": "car" },
+    { "en": "Bus", "hi": "बस", "trans": "bus" },
+    { "en": "Train", "hi": "ट्रेन", "trans": "train" },
+    { "en": "Airplane", "hi": "हवाई जहाज़", "trans": "hawaai jahaaz" },
+    { "en": "Bicycle", "hi": "साइकिल", "trans": "saikil" },
+    { "en": "Street", "hi": "सड़क", "trans": "sadak" },
+    { "en": "Road", "hi": "रास्ता", "trans": "raasta" },
+    { "en": "City", "hi": "शहर", "trans": "shehar" },
+    { "en": "Village", "hi": "गाँव", "trans": "gaon" },
+    { "en": "Hotel", "hi": "होटल", "trans": "hotel" },
+    { "en": "Airport", "hi": "हवाई अड्डा", "trans": "hawaai adda" },
+    { "en": "Station", "hi": "स्टेशन", "trans": "station" },
+    { "en": "Ticket", "hi": "टिकट", "trans": "ticket" },
+    { "en": "Baggage", "hi": "सामान", "trans": "saamaan" },
+    { "en": "Map", "hi": "नक्शा", "trans": "naksha" },
+    { "en": "Journey", "hi": "यात्रा", "trans": "yaatra" },
+    { "en": "Left", "hi": "बायाँ", "trans": "baayaan" },
+    { "en": "Right", "hi": "दायाँ", "trans": "daayaan" },
+    { "en": "Near", "hi": "पास", "trans": "paas" },
+    { "en": "Far", "hi": "दूर", "trans": "door" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "animals",
+  "title": "Animals",
+  "items": [
+    { "en": "Dog", "hi": "कुत्ता", "trans": "kutta" },
+    { "en": "Cat", "hi": "बिल्ली", "trans": "billi" },
+    { "en": "Cow", "hi": "गाय", "trans": "gaay" },
+    { "en": "Bull", "hi": "बैल", "trans": "bail" },
+    { "en": "Horse", "hi": "घोड़ा", "trans": "ghoda" },
+    { "en": "Elephant", "hi": "हाथी", "trans": "haathi" },
+    { "en": "Lion", "hi": "शेर", "trans": "sher" },
+    { "en": "Tiger", "hi": "बाघ", "trans": "baagh" },
+    { "en": "Bear", "hi": "भालू", "trans": "bhaalu" },
+    { "en": "Monkey", "hi": "बंदर", "trans": "bandar" },
+    { "en": "Bird", "hi": "पक्षी", "trans": "pakshi" },
+    { "en": "Crow", "hi": "कौआ", "trans": "kauwa" },
+    { "en": "Fish", "hi": "मछली", "trans": "machhli" },
+    { "en": "Snake", "hi": "साँप", "trans": "saamp" },
+    { "en": "Rat", "hi": "चूहा", "trans": "chuha" },
+    { "en": "Rabbit", "hi": "खरगोश", "trans": "khargosh" },
+    { "en": "Duck", "hi": "बत्तख", "trans": "battakh" },
+    { "en": "Goat", "hi": "बकरी", "trans": "bakri" },
+    { "en": "Donkey", "hi": "गधा", "trans": "gadha" },
+    { "en": "Hen", "hi": "मुर्गी", "trans": "murgi" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "household",
+  "title": "Household Items",
+  "items": [
+    { "en": "Door", "kn": "ಬಾಗಿಲು", "trans": "baagilu" },
+    { "en": "Window", "kn": "ಕಿಟಕಿ", "trans": "kitaki" },
+    { "en": "Room", "kn": "ಕೋಣೆ", "trans": "kone" },
+    { "en": "Kitchen", "kn": "ಅಡುಗೆಮನೆ", "trans": "adugemane" },
+    { "en": "Bathroom", "kn": "ಸ್ನಾನಗೃಹ", "trans": "snaanagruha" },
+    { "en": "Bed", "kn": "ಹಾಸಿಗೆ", "trans": "haasige" },
+    { "en": "Chair", "kn": "ಕುರ್ಚಿ", "trans": "kurchi" },
+    { "en": "Table", "kn": "ಮೇಜು", "trans": "meju" },
+    { "en": "Sofa", "kn": "ಸೋಫಾ", "trans": "sofa" },
+    { "en": "Cup", "kn": "ಲೋಟ", "trans": "lota" },
+    { "en": "Glass", "kn": "ಗ್ಲಾಸು", "trans": "glasu" },
+    { "en": "Plate", "kn": "ತಟ್ಟೆ", "trans": "tatte" },
+    { "en": "Spoon", "kn": "ಚಮಚ", "trans": "chamacha" },
+    { "en": "Knife", "kn": "ಚಾಕು", "trans": "chaaku" },
+    { "en": "Fork", "kn": "ಫೋರ್ಕ್", "trans": "fork" },
+    { "en": "Lamp", "kn": "ದೀಪ", "trans": "deepa" },
+    { "en": "Clock", "kn": "ಗಡಿಯಾರ", "trans": "gadiyaara" },
+    { "en": "Mirror", "kn": "ಕನ್ನಡಿ", "trans": "kannadi" },
+    { "en": "Soap", "kn": "ಸೋಪು", "trans": "sopu" },
+    { "en": "Key", "kn": "ಕೀ", "trans": "kee" }
+  ]
+}

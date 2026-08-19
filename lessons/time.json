@@ -1,0 +1,26 @@
+{
+  "id": "time",
+  "title": "Time & Days",
+  "items": [
+    { "en": "Today", "hi": "आज", "trans": "aaj" },
+    { "en": "Tomorrow", "hi": "कल", "trans": "kal" },
+    { "en": "Yesterday", "hi": "बीता कल", "trans": "beeta kal" },
+    { "en": "Hour", "hi": "घंटा", "trans": "ghanta" },
+    { "en": "Minute", "hi": "मिनट", "trans": "minat" },
+    { "en": "Week", "hi": "सप्ताह", "trans": "saptaah" },
+    { "en": "Month", "hi": "महीना", "trans": "mahina" },
+    { "en": "Year", "hi": "साल", "trans": "saal" },
+    { "en": "Monday", "hi": "सोमवार", "trans": "somvaar" },
+    { "en": "Tuesday", "hi": "मंगलवार", "trans": "mangalvaar" },
+    { "en": "Wednesday", "hi": "बुधवार", "trans": "budhvaar" },
+    { "en": "Thursday", "hi": "गुरुवार", "trans": "guruvaar" },
+    { "en": "Friday", "hi": "शुक्रवार", "trans": "shukravaar" },
+    { "en": "Saturday", "hi": "शनिवार", "trans": "shanivaar" },
+    { "en": "Sunday", "hi": "रविवार", "trans": "ravivaar" },
+    { "en": "Day", "hi": "दिन", "trans": "din" },
+    { "en": "Night", "hi": "रात", "trans": "raat" },
+    { "en": "Morning", "hi": "सुबह", "trans": "subah" },
+    { "en": "Evening", "hi": "शाम", "trans": "shaam" },
+    { "en": "Clock", "hi": "घड़ी", "trans": "ghadi" }
+  ]
+}

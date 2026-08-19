@@ -1,0 +1,26 @@
+{
+  "id": "education",
+  "title": "School & Education",
+  "items": [
+    { "en": "Classroom", "hi": "कक्षा", "trans": "kaksha" },
+    { "en": "Chalk", "hi": "चाक", "trans": "chaak" },
+    { "en": "Blackboard", "hi": "श्यामपट", "trans": "shyamapat" },
+    { "en": "Pen", "hi": "कलम", "trans": "kalam" },
+    { "en": "Pencil", "hi": "पेंसिल", "trans": "pencil" },
+    { "en": "Notebook", "hi": "कॉपी", "trans": "copy" },
+    { "en": "Paper", "hi": "काग़ज़", "trans": "kaagaz" },
+    { "en": "Syllabus", "hi": "पाठ्यक्रम", "trans": "paathykram" },
+    { "en": "Question", "hi": "प्रश्न", "trans": "prashn" },
+    { "en": "Answer", "hi": "उत्तर", "trans": "uttar" },
+    { "en": "Homework", "hi": "गृहकार्य", "trans": "grihkary" },
+    { "en": "Exam", "hi": "परीक्षा", "trans": "pareeksha" },
+    { "en": "Result", "hi": "परिणाम", "trans": "parinaam" },
+    { "en": "Marks", "hi": "अंक", "trans": "ank" },
+    { "en": "Lesson", "hi": "पाठ", "trans": "paath" },
+    { "en": "Map", "hi": "नक्शा", "trans": "naksha" },
+    { "en": "Ruler", "hi": "स्केल", "trans": "skel" },
+    { "en": "Bag", "hi": "झोला", "trans": "jhola" },
+    { "en": "Attendance", "hi": "उपस्थिति", "trans": "upasthiti" },
+    { "en": "Knowledge", "hi": "ज्ञान", "trans": "gyaan" }
+  ]
+}

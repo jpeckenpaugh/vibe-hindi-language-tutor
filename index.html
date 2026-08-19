@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>English &middot; Hindi Language Tutor</title>
+<title>English &middot; Hindi &amp; Kannada Language Tutor</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-  <h1>English <span class="hi">&middot;</span> हिंदी Language Tutor</h1>
-  <p id="subtitle">5 lessons &middot; 100 essential vocabulary words</p>
+  <h1>English <span class="hi">&middot;</span> <span id="appLangLabel">हिंदी</span> Language Tutor</h1>
+  <p id="subtitle">35 lessons &middot; 700 essential vocabulary words</p>
 </header>
 
 <div class="tabs">
@@ -21,6 +21,10 @@
 </div>
 
 <div class="lesson-select-wrap">
+  <select id="langSelect" aria-label="Choose language">
+    <option value="hi">हिंदी (Hindi)</option>
+    <option value="kn">ಕನ್ನಡ (Kannada)</option>
+  </select>
   <select id="lessonSelect"></select>
 </div>
 
@@ -30,10 +34,12 @@
   <div class="flashcard">
     <div class="flashcard-inner" id="flashcardInner">
       <div class="flashcard-face front">
+        <button class="speak" id="speakEn" title="Pronounce" aria-label="Pronounce English"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
         <div class="flashcard-word" id="fcWord">Hello</div>
         <div class="flashcard-hint">Click to reveal</div>
       </div>
       <div class="flashcard-face back">
+        <button class="speak" id="speakHi" title="Pronounce" aria-label="Pronounce translation"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
         <div class="flashcard-word" id="fcHi">नमस्ते</div>
         <div class="flashcard-extra" id="fcTrans">(namaste)</div>
       </div>
@@ -51,7 +57,7 @@
 <section id="view-quiz" class="view card">
   <div id="quizStart">
     <h2 style="text-align:center; margin-bottom:10px;">Multiple Choice Quiz</h2>
-    <p style="text-align:center; color:var(--muted); margin-bottom:22px;" id="quizStartSub">20 questions &mdash; pick the correct Hindi translation.</p>
+    <p style="text-align:center; color:var(--muted); margin-bottom:22px;" id="quizStartSub">20 questions &mdash; pick the correct translation.</p>
     <div style="display:flex; justify-content:center;">
       <button id="startQuizBtn">Start Quiz</button>
     </div>
@@ -59,7 +65,8 @@
   <div id="quizActive" style="display:none;">
     <div class="lesson-label" id="qLessonLabel"></div>
     <div class="quiz-question" id="qWord"></div>
-    <div class="quiz-sub" id="qSub">Choose the Hindi translation</div>
+    <button class="speak" id="qSpeak" title="Pronounce" aria-label="Pronounce question" style="display:flex; margin:0 auto 12px;"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+    <div class="quiz-sub" id="qSub">Choose the translation</div>
     <div class="options" id="qOptions"></div>
     <div class="score-bar"><div class="score-fill" id="scoreFill"></div></div>
     <div class="counter" id="qCounter"></div>
@@ -120,11 +127,17 @@
 
 <!-- TITLE SCREEN -->
 <div class="overlay" id="titleScreen">
-  <div class="title-logo">English <span class="hi">&middot;</span> हिंदी Tutor</div>
-  <div class="title-tagline">Learn 100 essential vocabulary words across 5 lessons</div>
+  <div class="title-logo">English <span class="hi">&middot;</span> <span id="titleLangLabel">हिंदी</span> Tutor</div>
+  <div class="title-tagline" id="titleTagline">Learn 700 essential vocabulary words across 35 lessons</div>
   <div class="title-form">
     <label for="studentName">Enter your name to begin</label>
     <input type="text" id="studentName" class="name-input" placeholder="Your name" maxlength="40" autocomplete="off">
+    <div class="title-lang-row">
+      <select id="titleLangSelect" aria-label="Choose language">
+        <option value="hi">हिंदी (Hindi)</option>
+        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+      </select>
+    </div>
     <div class="title-actions">
       <button id="startBtn">Start Learning</button>
       <button id="aboutBtn" class="ghost">About</button>
@@ -136,10 +149,11 @@
 <div class="modal-backdrop" id="aboutModal">
   <div class="modal">
     <h2>About</h2>
-    <div class="version">Version v0.1</div>
+    <div class="version">Version v0.2</div>
     <ul>
-      <li><span class="mark">&#10003;</span>5 lessons with 20 vocabulary words each (100 total)</li>
-      <li><span class="mark">&#10003;</span>Flip flashcards to reveal Hindi translation &amp; transliteration</li>
+      <li><span class="mark">&#10003;</span>35 lessons with 20 vocabulary words each (700 total)</li>
+      <li><span class="mark">&#10003;</span>Learn Hindi or Kannada (Kannada = ಕನ್ನಡ)</li>
+      <li><span class="mark">&#10003;</span>Flip flashcards to reveal the translation &amp; transliteration</li>
       <li><span class="mark">&#10003;</span>Multiple-choice quiz with instant feedback</li>
       <li><span class="mark">&#10003;</span>Searchable glossary for every lesson</li>
       <li><span class="mark">&#10003;</span>Progress dashboard with quiz score history</li>

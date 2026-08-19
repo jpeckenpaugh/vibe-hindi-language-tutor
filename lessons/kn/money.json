@@ -1,0 +1,26 @@
+{
+  "id": "money",
+  "title": "Money & Finance",
+  "items": [
+    { "en": "Coin", "kn": "ನಾಣ್ಯ", "trans": "naanya" },
+    { "en": "Note", "kn": "ನೋಟು", "trans": "notu" },
+    { "en": "Bank", "kn": "ಬ್ಯಾಂಕ್", "trans": "byank" },
+    { "en": "Interest", "kn": "ಬಡ್ಡಿ", "trans": "baddi" },
+    { "en": "Loan", "kn": "ಸಾಲ", "trans": "saala" },
+    { "en": "Debt", "kn": "ಋಣ", "trans": "runa" },
+    { "en": "Savings", "kn": "ಉಳಿತಾಯ", "trans": "ulitaaya" },
+    { "en": "Investment", "kn": "ಹೂಡಿಕೆ", "trans": "hoodike" },
+    { "en": "Profit", "kn": "ಲಾಭ", "trans": "laabha" },
+    { "en": "Loss", "kn": "ನಷ್ಟ", "trans": "nashta" },
+    { "en": "Account", "kn": "ಖಾತೆ", "trans": "khaathe" },
+    { "en": "Cash", "kn": "ನಗದು", "trans": "nagadu" },
+    { "en": "Cheque", "kn": "ಚೆಕ್", "trans": "chek" },
+    { "en": "Tax", "kn": "ತೆರಿಗೆ", "trans": "terige" },
+    { "en": "Salary", "kn": "ಸಂಬಳ", "trans": "sambala" },
+    { "en": "Wage", "kn": "ಕೂಲಿ", "trans": "kooli" },
+    { "en": "Price", "kn": "ಬೆಲೆ", "trans": "bele" },
+    { "en": "Valuables", "kn": "ಬೆಲೆಬಾಳುವ ವಸ್ತು", "trans": "belebaaluva vastu" },
+    { "en": "Expense", "kn": "ಖರ್ಚು", "trans": "kharchu" },
+    { "en": "Income", "kn": "ಆದಾಯ", "trans": "aadaaya" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "numbers",
+  "title": "Numbers 1-20",
+  "items": [
+    { "en": "One", "kn": "ಒಂದು", "trans": "ondu" },
+    { "en": "Two", "kn": "ಎರಡು", "trans": "eradu" },
+    { "en": "Three", "kn": "ಮೂರು", "trans": "mooru" },
+    { "en": "Four", "kn": "ನಾಲ್ಕು", "trans": "naalku" },
+    { "en": "Five", "kn": "ಐದು", "trans": "aidu" },
+    { "en": "Six", "kn": "ಆರು", "trans": "aaru" },
+    { "en": "Seven", "kn": "ಏಳು", "trans": "eelu" },
+    { "en": "Eight", "kn": "ಎಂಟು", "trans": "entu" },
+    { "en": "Nine", "kn": "ಒಂಬತ್ತು", "trans": "ombattu" },
+    { "en": "Ten", "kn": "ಹತ್ತು", "trans": "hattu" },
+    { "en": "Eleven", "kn": "ಹನ್ನೊಂದು", "trans": "hannondhu" },
+    { "en": "Twelve", "kn": "ಹನ್ನೆರಡು", "trans": "hanneraeradu" },
+    { "en": "Thirteen", "kn": "ಹದಿಮೂರು", "trans": "hadimooru" },
+    { "en": "Fourteen", "kn": "ಹದಿನಾಲ್ಕು", "trans": "hadinaalku" },
+    { "en": "Fifteen", "kn": "ಹದಿನೈದು", "trans": "hadinaidu" },
+    { "en": "Sixteen", "kn": "ಹದಿನಾರು", "trans": "hadinaaru" },
+    { "en": "Seventeen", "kn": "ಹದಿನೇಳು", "trans": "hadineelu" },
+    { "en": "Eighteen", "kn": "ಹದಿನೆಂಟು", "trans": "hadinentu" },
+    { "en": "Nineteen", "kn": "ಹತ್ತೊಂಬತ್ತು", "trans": "hattomabattu" },
+    { "en": "Twenty", "kn": "ಇಪ್ಪತ್ತು", "trans": "ippattu" }
+  ]
+}

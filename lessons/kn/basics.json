@@ -1,0 +1,26 @@
+{
+  "id": "basics",
+  "title": "Greetings & Basics",
+  "items": [
+    { "en": "Hello", "kn": "ನಮಸ್ಕಾರ", "trans": "namaskara" },
+    { "en": "Goodbye", "kn": "ವಿದಾಯ", "trans": "vidaaya" },
+    { "en": "Thank you", "kn": "ಧನ್ಯವಾದ", "trans": "dhanyavaada" },
+    { "en": "Please", "kn": "ದಯವಿಟ್ಟು", "trans": "dayavittu" },
+    { "en": "Yes", "kn": "ಹೌದು", "trans": "haudu" },
+    { "en": "No", "kn": "ಇಲ್ಲ", "trans": "illa" },
+    { "en": "Water", "kn": "ನೀರು", "trans": "neeru" },
+    { "en": "Food", "kn": "ಆಹಾರ", "trans": "aahaara" },
+    { "en": "House", "kn": "ಮನೆ", "trans": "mane" },
+    { "en": "School", "kn": "ಶಾಲೆ", "trans": "shaale" },
+    { "en": "Friend", "kn": "ಸ್ನೇಹಿತ", "trans": "sneehita" },
+    { "en": "Mother", "kn": "ತಾಯಿ", "trans": "thaayi" },
+    { "en": "Father", "kn": "ತಂದೆ", "trans": "thande" },
+    { "en": "Morning", "kn": "ಬೆಳಿಗ್ಗೆ", "trans": "beligge" },
+    { "en": "Night", "kn": "ರಾತ್ರಿ", "trans": "raatri" },
+    { "en": "Book", "kn": "ಪುಸ್ತಕ", "trans": "pustaka" },
+    { "en": "Love", "kn": "ಪ್ರೀತಿ", "trans": "preethi" },
+    { "en": "Sun", "kn": "ಸೂರ್ಯ", "trans": "soorya" },
+    { "en": "Money", "kn": "ಹಣ", "trans": "hana" },
+    { "en": "Happy", "kn": "ಸಂತೋಷ", "trans": "santhosha" }
+  ]
+}

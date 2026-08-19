@@ -1,0 +1,26 @@
+{
+  "id": "daily",
+  "title": "Daily Life",
+  "items": [
+    { "en": "Time", "kn": "ಸಮಯ", "trans": "samaya" },
+    { "en": "Day", "kn": "ದಿನ", "trans": "dina" },
+    { "en": "Week", "kn": "ವಾರ", "trans": "vaara" },
+    { "en": "Month", "kn": "ತಿಂಗಳು", "trans": "tingalu" },
+    { "en": "Year", "kn": "ವರ್ಷ", "trans": "varsha" },
+    { "en": "Work", "kn": "ಕೆಲಸ", "trans": "kelasa" },
+    { "en": "Sleep", "kn": "ನಿದ್ದೆ", "trans": "nidde" },
+    { "en": "Health", "kn": "ಆರೋಗ್ಯ", "trans": "aarogya" },
+    { "en": "Body", "kn": "ದೇಹ", "trans": "deha" },
+    { "en": "Hand", "kn": "ಕೈ", "trans": "kai" },
+    { "en": "Head", "kn": "ತಲೆ", "trans": "tale" },
+    { "en": "Eye", "kn": "ಕಣ್ಣು", "trans": "kannu" },
+    { "en": "Ear", "kn": "ಕಿವಿ", "trans": "kivi" },
+    { "en": "Heart", "kn": "ಹೃದಯ", "trans": "hrudaya" },
+    { "en": "Foot", "kn": "ಪಾದ", "trans": "paada" },
+    { "en": "Home", "kn": "ಮನೆ", "trans": "mane" },
+    { "en": "Door", "kn": "ಬಾಗಿಲು", "trans": "baagilu" },
+    { "en": "Window", "kn": "ಕಿಟಕಿ", "trans": "kitaki" },
+    { "en": "Chair", "kn": "ಕುರ್ಚಿ", "trans": "kurchi" },
+    { "en": "Table", "kn": "ಮೇಜು", "trans": "meju" }
+  ]
+}

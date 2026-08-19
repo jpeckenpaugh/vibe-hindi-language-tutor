@@ -1,0 +1,26 @@
+{
+  "id": "money",
+  "title": "Money & Finance",
+  "items": [
+    { "en": "Coin", "hi": "सिक्का", "trans": "sikka" },
+    { "en": "Note", "hi": "नोट", "trans": "not" },
+    { "en": "Bank", "hi": "बैंक", "trans": "bank" },
+    { "en": "Interest", "hi": "ब्याज़", "trans": "byaaj" },
+    { "en": "Loan", "hi": "कर्ज़", "trans": "karz" },
+    { "en": "Debt", "hi": "क़र्ज़", "trans": "qarz" },
+    { "en": "Savings", "hi": "बचत", "trans": "bachat" },
+    { "en": "Investment", "hi": "निवेश", "trans": "nivesh" },
+    { "en": "Profit", "hi": "लाभ", "trans": "laabh" },
+    { "en": "Loss", "hi": "नुक़सान", "trans": "nuksaan" },
+    { "en": "Account", "hi": "खाता", "trans": "khaata" },
+    { "en": "Cash", "hi": "नकद", "trans": "nakad" },
+    { "en": "Cheque", "hi": "चेक", "trans": "chek" },
+    { "en": "Tax", "hi": "कर", "trans": "kar" },
+    { "en": "Salary", "hi": "वेतन", "trans": "vetan" },
+    { "en": "Wage", "hi": "मज़दूरी", "trans": "mazdoori" },
+    { "en": "Price", "hi": "मूल्य", "trans": "moolya" },
+    { "en": "Valuables", "hi": "कीमती सामान", "trans": "keemti saamaan" },
+    { "en": "Expense", "hi": "खर्च", "trans": "kharch" },
+    { "en": "Income", "hi": "आय", "trans": "aay" }
+  ]
+}

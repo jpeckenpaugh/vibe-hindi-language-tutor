@@ -1,0 +1,26 @@
+{
+  "id": "numbers",
+  "title": "Numbers 1-20",
+  "items": [
+    { "en": "One", "hi": "एक", "trans": "ek" },
+    { "en": "Two", "hi": "दो", "trans": "do" },
+    { "en": "Three", "hi": "तीन", "trans": "teen" },
+    { "en": "Four", "hi": "चार", "trans": "chaar" },
+    { "en": "Five", "hi": "पाँच", "trans": "paanch" },
+    { "en": "Six", "hi": "छह", "trans": "chhe" },
+    { "en": "Seven", "hi": "सात", "trans": "saat" },
+    { "en": "Eight", "hi": "आठ", "trans": "aath" },
+    { "en": "Nine", "hi": "नौ", "trans": "nau" },
+    { "en": "Ten", "hi": "दस", "trans": "das" },
+    { "en": "Eleven", "hi": "ग्यारह", "trans": "gyaarah" },
+    { "en": "Twelve", "hi": "बारह", "trans": "baarah" },
+    { "en": "Thirteen", "hi": "तेरह", "trans": "terah" },
+    { "en": "Fourteen", "hi": "चौदह", "trans": "chaudah" },
+    { "en": "Fifteen", "hi": "पंद्रह", "trans": "pandrah" },
+    { "en": "Sixteen", "hi": "सोलह", "trans": "solah" },
+    { "en": "Seventeen", "hi": "सत्रह", "trans": "satrah" },
+    { "en": "Eighteen", "hi": "अठारह", "trans": "atharah" },
+    { "en": "Nineteen", "hi": "उन्नीस", "trans": "unnees" },
+    { "en": "Twenty", "hi": "बीस", "trans": "bees" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "jobs",
+  "title": "Occupations",
+  "items": [
+    { "en": "Teacher", "hi": "शिक्षक", "trans": "shikshak" },
+    { "en": "Doctor", "hi": "डॉक्टर", "trans": "daktar" },
+    { "en": "Engineer", "hi": "अभियंता", "trans": "abhiyanta" },
+    { "en": "Farmer", "hi": "किसान", "trans": "kisaan" },
+    { "en": "Cook", "hi": "रसोइया", "trans": "rasoiya" },
+    { "en": "Driver", "hi": "ड्राइवर", "trans": "driver" },
+    { "en": "Police", "hi": "पुलिस", "trans": "police" },
+    { "en": "Soldier", "hi": "सैनिक", "trans": "sainik" },
+    { "en": "Lawyer", "hi": "वकील", "trans": "wakeel" },
+    { "en": "Shopkeeper", "hi": "दुकानदार", "trans": "dukaandar" },
+    { "en": "Tailor", "hi": "दर्ज़ी", "trans": "darzi" },
+    { "en": "Barber", "hi": "नाई", "trans": "nai" },
+    { "en": "Nurse", "hi": "नर्स", "trans": "nurse" },
+    { "en": "Businessman", "hi": "व्यापारी", "trans": "vyaapaari" },
+    { "en": "Student", "hi": "छात्र", "trans": "chhaatra" },
+    { "en": "Writer", "hi": "लेखक", "trans": "lekhak" },
+    { "en": "Painter", "hi": "चित्रकार", "trans": "chitrakar" },
+    { "en": "Musician", "hi": "संगीतकार", "trans": "sangeetkaar" },
+    { "en": "Carpenter", "hi": "बढ़ई", "trans": "barhai" },
+    { "en": "Milkman", "hi": "ग्वाला", "trans": "gwaala" }
+  ]
+}

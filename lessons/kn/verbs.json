@@ -1,0 +1,26 @@
+{
+  "id": "verbs",
+  "title": "Common Verbs",
+  "items": [
+    { "en": "To eat", "kn": "ತಿನ್ನು", "trans": "tinnu" },
+    { "en": "To drink", "kn": "ಕುಡಿ", "trans": "kudi" },
+    { "en": "To go", "kn": "ಹೋಗು", "trans": "hogu" },
+    { "en": "To come", "kn": "ಬರು", "trans": "baru" },
+    { "en": "To sleep", "kn": "ಮಲಗು", "trans": "malagu" },
+    { "en": "To speak", "kn": "ಮಾತನಾಡು", "trans": "maathanaadu" },
+    { "en": "To see", "kn": "ನೋಡು", "trans": "nodu" },
+    { "en": "To hear", "kn": "ಕೇಳು", "trans": "kelu" },
+    { "en": "To read", "kn": "ಓದು", "trans": "odu" },
+    { "en": "To write", "kn": "ಬರೆ", "trans": "bare" },
+    { "en": "To buy", "kn": "ಖರೀದಿಸು", "trans": "khareedisu" },
+    { "en": "To sell", "kn": "ಮಾರು", "trans": "maaru" },
+    { "en": "To give", "kn": "ಕೊಡು", "trans": "kodu" },
+    { "en": "To take", "kn": "ತೆಗೆದುಕೊಳ್ಳು", "trans": "tegedukollu" },
+    { "en": "To sit", "kn": "ಕುಳಿತುಕೊಳ್ಳು", "trans": "kulitukollu" },
+    { "en": "To stand", "kn": "ನಿಲ್ಲು", "trans": "nillu" },
+    { "en": "To run", "kn": "ಓಡು", "trans": "odu" },
+    { "en": "To walk", "kn": "ನಡೆ", "trans": "nade" },
+    { "en": "To work", "kn": "ಕೆಲಸ ಮಾಡು", "trans": "kelasa maadu" },
+    { "en": "To play", "kn": "ಆಡು", "trans": "aadu" }
+  ]
+}

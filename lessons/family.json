@@ -1,0 +1,26 @@
+{
+  "id": "family",
+  "title": "Family & People",
+  "items": [
+    { "en": "Brother", "hi": "भाई", "trans": "bhai" },
+    { "en": "Sister", "hi": "बहन", "trans": "bahan" },
+    { "en": "Son", "hi": "बेटा", "trans": "beta" },
+    { "en": "Daughter", "hi": "बेटी", "trans": "beti" },
+    { "en": "Grandmother", "hi": "दादी", "trans": "daadi" },
+    { "en": "Grandfather", "hi": "दादा", "trans": "daada" },
+    { "en": "Uncle", "hi": "चाचा", "trans": "chacha" },
+    { "en": "Aunt", "hi": "चाची", "trans": "chachi" },
+    { "en": "Husband", "hi": "पति", "trans": "pati" },
+    { "en": "Wife", "hi": "पत्नी", "trans": "patni" },
+    { "en": "Child", "hi": "बच्चा", "trans": "bachcha" },
+    { "en": "Man", "hi": "आदमी", "trans": "aadmi" },
+    { "en": "Woman", "hi": "औरत", "trans": "aurat" },
+    { "en": "Boy", "hi": "लड़का", "trans": "ladka" },
+    { "en": "Girl", "hi": "लड़की", "trans": "ladki" },
+    { "en": "People", "hi": "लोग", "trans": "log" },
+    { "en": "Neighbor", "hi": "पड़ोसी", "trans": "padosi" },
+    { "en": "Teacher", "hi": "शिक्षक", "trans": "shikshak" },
+    { "en": "Doctor", "hi": "डॉक्टर", "trans": "doctor" },
+    { "en": "Family", "hi": "परिवार", "trans": "parivaar" }
+  ]
+}

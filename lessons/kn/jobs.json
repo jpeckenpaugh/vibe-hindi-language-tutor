@@ -1,0 +1,26 @@
+{
+  "id": "jobs",
+  "title": "Occupations",
+  "items": [
+    { "en": "Teacher", "kn": "ಶಿಕ್ಷಕ", "trans": "shikshaka" },
+    { "en": "Doctor", "kn": "ವೈದ್ಯ", "trans": "vaidya" },
+    { "en": "Engineer", "kn": "ಇಂಜಿನಿಯರ್", "trans": "injiniyar" },
+    { "en": "Farmer", "kn": "ರೈತ", "trans": "raitha" },
+    { "en": "Cook", "kn": "ಅಡುಗೆಯವ", "trans": "adugeyava" },
+    { "en": "Driver", "kn": "ಚಾಲಕ", "trans": "chaalaka" },
+    { "en": "Police", "kn": "ಪೊಲೀಸ್", "trans": "police" },
+    { "en": "Soldier", "kn": "ಸೈನಿಕ", "trans": "sainika" },
+    { "en": "Lawyer", "kn": "ವಕೀಲ", "trans": "vakeela" },
+    { "en": "Shopkeeper", "kn": "ಅಂಗಡಿಯವ", "trans": "angadiyava" },
+    { "en": "Tailor", "kn": "ದರ್ಜಿ", "trans": "darji" },
+    { "en": "Barber", "kn": "ಕ್ಷೌರಿಕ", "trans": "kshaurika" },
+    { "en": "Nurse", "kn": "ನರ್ಸ್", "trans": "nars" },
+    { "en": "Businessman", "kn": "ವ್ಯಾಪಾರಿ", "trans": "vyaapaari" },
+    { "en": "Student", "kn": "ವಿದ್ಯಾರ್ಥಿ", "trans": "vidyaarthi" },
+    { "en": "Writer", "kn": "ಲೇಖಕ", "trans": "lekhaka" },
+    { "en": "Painter", "kn": "ಚಿತ್ರಕಾರ", "trans": "chitrakara" },
+    { "en": "Musician", "kn": "ಸಂಗೀತಗಾರ", "trans": "sangeethagaara" },
+    { "en": "Carpenter", "kn": "ಬಡಗಿ", "trans": "badagi" },
+    { "en": "Milkman", "kn": "ಹಾಲುಗಾರ", "trans": "haalugaara" }
+  ]
+}

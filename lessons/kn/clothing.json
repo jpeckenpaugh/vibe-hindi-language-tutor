@@ -1,0 +1,26 @@
+{
+  "id": "clothing",
+  "title": "Clothing",
+  "items": [
+    { "en": "Shirt", "kn": "ಅಂಗಿ", "trans": "angi" },
+    { "en": "Trousers", "kn": "ಪ್ಯಾಂಟು", "trans": "pyantu" },
+    { "en": "Saree", "kn": "ಸೀರೆ", "trans": "seere" },
+    { "en": "Kurta", "kn": "ಕುರ್ತಾ", "trans": "kurtaa" },
+    { "en": "Dhoti", "kn": "ಧೋತಿ", "trans": "dhoti" },
+    { "en": "Dress", "kn": "ಉಡುಪು", "trans": "udupu" },
+    { "en": "Shawl", "kn": "ಶಾಲು", "trans": "shaalu" },
+    { "en": "Coat", "kn": "ಕೋಟು", "trans": "kotu" },
+    { "en": "Socks", "kn": "ಕಾಲುಚೀಲ", "trans": "kaalucheela" },
+    { "en": "Shoes", "kn": "ಜೋಡು", "trans": "jodu" },
+    { "en": "Hat", "kn": "ಟೋಪಿ", "trans": "topi" },
+    { "en": "Scarf", "kn": "ದುಪ್ಪಟಿ", "trans": "duppati" },
+    { "en": "Gloves", "kn": "ಕೈಗವಸು", "trans": "kaigavasu" },
+    { "en": "Belt", "kn": "ಬೆಲ್ಟು", "trans": "beltu" },
+    { "en": "Shorts", "kn": "ನಿಕ್ಕರ್", "trans": "nikkar" },
+    { "en": "Sweater", "kn": "ಸ್ವೆಟರ್", "trans": "svetar" },
+    { "en": "Undergarment", "kn": "ಒಳ ಉಡುಪು", "trans": "ola udupu" },
+    { "en": "Button", "kn": "ಗುಂಡಿ", "trans": "gundi" },
+    { "en": "Sleeve", "kn": "ತೋಳು", "trans": "tolu" },
+    { "en": "Pocket", "kn": "ಜೇಬು", "trans": "jebu" }
+  ]
+}

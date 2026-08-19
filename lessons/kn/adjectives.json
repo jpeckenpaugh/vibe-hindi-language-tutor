@@ -1,0 +1,26 @@
+{
+  "id": "adjectives",
+  "title": "Adjectives",
+  "items": [
+    { "en": "Big", "kn": "ದೊಡ್ಡ", "trans": "dodda" },
+    { "en": "Small", "kn": "ಚಿಕ್ಕ", "trans": "chikka" },
+    { "en": "Tall", "kn": "ಎತ್ತರ", "trans": "ettara" },
+    { "en": "Short", "kn": "ಕುಳ್ಳ", "trans": "kulla" },
+    { "en": "Fat", "kn": "ದಪ್ಪ", "trans": "dappa" },
+    { "en": "Thin", "kn": "ತೆಳ್ಳಗಿನ", "trans": "thellagina" },
+    { "en": "New", "kn": "ಹೊಸ", "trans": "hosa" },
+    { "en": "Old", "kn": "ಹಳೆಯ", "trans": "haleya" },
+    { "en": "Good", "kn": "ಒಳ್ಳೆಯ", "trans": "olleeya" },
+    { "en": "Bad", "kn": "ಕೆಟ್ಟ", "trans": "ketta" },
+    { "en": "Hot", "kn": "ಬಿಸಿ", "trans": "bisi" },
+    { "en": "Cold", "kn": "ತಂಪು", "trans": "tampu" },
+    { "en": "Sweet", "kn": "ಸಿಹಿ", "trans": "sihi" },
+    { "en": "Bitter", "kn": "ಕಹಿ", "trans": "kahi" },
+    { "en": "Beautiful", "kn": "ಸುಂದರ", "trans": "sundara" },
+    { "en": "Ugly", "kn": "ಕುರೂಪ", "trans": "kuruupa" },
+    { "en": "Clean", "kn": "ಸ್ವಚ್ಛ", "trans": "swachchha" },
+    { "en": "Dirty", "kn": "ಕೊಳಕು", "trans": "kolaku" },
+    { "en": "Fast", "kn": "ವೇಗ", "trans": "vega" },
+    { "en": "Slow", "kn": "ನಿಧಾನ", "trans": "nidhaana" }
+  ]
+}

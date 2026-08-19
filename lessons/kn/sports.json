@@ -1,0 +1,26 @@
+{
+  "id": "sports",
+  "title": "Sports & Games",
+  "items": [
+    { "en": "Cricket", "kn": "ಕ್ರಿಕೆಟ್", "trans": "kriket" },
+    { "en": "Football", "kn": "ಫುಟ್ಬಾಲ್", "trans": "phutbaal" },
+    { "en": "Hockey", "kn": "ಹಾಕಿ", "trans": "haaki" },
+    { "en": "Badminton", "kn": "ಬ್ಯಾಡ್ಮಿಂಟನ್", "trans": "byadimintan" },
+    { "en": "Chess", "kn": "ಚದುರಂಗ", "trans": "chaduranga" },
+    { "en": "Kabaddi", "kn": "ಕಬಡ್ಡಿ", "trans": "kabaddi" },
+    { "en": "Kho-kho", "kn": "ಖೋ-ಖೋ", "trans": "kho-kho" },
+    { "en": "Tennis", "kn": "ಟೆನಿಸ್", "trans": "tenis" },
+    { "en": "Wrestling", "kn": "ಕುಸ್ತಿ", "trans": "kusti" },
+    { "en": "Swimming", "kn": "ಈಜು", "trans": "eeju" },
+    { "en": "Running", "kn": "ಓಟ", "trans": "ota" },
+    { "en": "Jump", "kn": "ಜಿಗಿ", "trans": "jigi" },
+    { "en": "Team", "kn": "ತಂಡ", "trans": "tanda" },
+    { "en": "Match", "kn": "ಪಂದ್ಯ", "trans": "pandya" },
+    { "en": "Player", "kn": "ಆಟಗಾರ", "trans": "aatagaara" },
+    { "en": "Ball", "kn": "ಚೆಂಡು", "trans": "chendu" },
+    { "en": "Bat", "kn": "ಬ್ಯಾಟ್", "trans": "byat" },
+    { "en": "Stadium", "kn": "ಕ್ರೀಡಾಂಗಣ", "trans": "kreedaangana" },
+    { "en": "Goal", "kn": "ಗೋಲು", "trans": "golu" },
+    { "en": "Win", "kn": "ಗೆಲುವು", "trans": "geluvu" }
+  ]
+}
