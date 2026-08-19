@@ -1,6 +1,10 @@
-# English · Hindi & Kannada Language Tutor (v0.2)
+# English · Hindi & Kannada Language Tutor (v0.3)
 
 A single-page, client-side language tutor for learning English/Hindi/Kannada vocabulary. No build tools, no dependencies — just HTML, CSS, and vanilla JavaScript.
+
+**Live demo:** <https://jpeckenpaugh.github.io/vibe-hindi-language-tutor/> · **Source:** <https://github.com/jpeckenpaugh/vibe-hindi-language-tutor>
+
+Built entirely by coding agents — see [How It Was Built](#how-it-was-built).
 
 ## Features
 
@@ -47,6 +51,7 @@ app.js              Application logic (loads lessons, quiz, dashboard, progress)
 lessons/*.json      Hindi lessons (one JSON file per lesson)
 lessons/kn/*.json   Kannada lessons (parallel set, same ids and English words)
 run.sh              Starts the local dev server on port 8181
+agent_0*.png        OpenCode session summaries (evidence for How It Was Built)
 ```
 
 ## Lesson Structure
@@ -82,6 +87,31 @@ Each lesson lives in its own JSON file. Hindi lessons live at `lessons/<id>.json
 | `hi`    | Hindi translation (Devanagari script) — Hindi files |
 | `kn`    | Kannada translation (Kannada script) — Kannada files |
 | `trans` | Phonetic transliteration in Latin script           |
+
+## How It Was Built
+
+**This project is a demonstration of agentic "vibe coding."** It was built entirely by three short-lived **DeepSeek V4 Flash** coding agents running in **OpenCode**, each inheriting the shared Git repository from the previous session. The human supplied the goals and direction; the agents performed implementation, content generation, and architectural extension. Session summary screenshots are included in the repo as evidence ([1](agent_01.png), [2](agent_02.png), [3](agent_03.png)).
+
+| Agent | Primary job | Session | Messages | Tokens | Cost |
+| ----- | ----------- | ------- | -------: | -----: | ---: |
+| 1 | Initial HTML/CSS/JS app, first Hindi lessons, Text-to-Speech | ~17 min | 95 | 82,093 | **$0.10** |
+| 2 | Expanded Hindi curriculum (remaining lessons) | ~4 min | 23 | 31,538 | **$0.02** |
+| 3 | Generalized to a multilingual tutor + Kannada curriculum | ~16 min | — | 150,665 | **$0.16** |
+| **Total** | Complete bilingual language-learning web app | ~37 agent-min | — | **264,296** | **$0.28** |
+
+*The sessions overlap in clock time, so wall-clock elapsed time was considerably less than the ~37 agent-minutes. Message counts reflect available data; "—" indicates it wasn't captured.*
+
+Each session was a different kind of software work. **Agent 1** did greenfield development: it established the UI, data model, lesson structure, flashcards, quiz, persistence, and Text-to-Speech — the architecture the later agents could build on. **Agent 2** did content/data expansion within that established schema, which is why it was so cheap (~$0.02). **Agent 3** did the hardest architectural work: generalizing the Hindi-only design into a two-language tutor (language selection, per-language lesson paths, labels, TTS codes, and progress separation) plus creating the Kannada curriculum.
+
+Notably, most of the ~264K total tokens were **cache reads** and **tool calls** — inspecting files, modifying state, and verifying work — rather than giant prompts. This wasn't *"user → giant prompt → AI spits out an app"*; it was *"user → agent → inspect → modify → verify"* iterated across a shared repository.
+
+*And now for the meta part:* this very README was written by a **fourth** agent, documenting the work of the previous three. The project is a work in progress, so the figures above are the **cost to date** and will keep growing as the story does.
+
+## Version History
+
+- **v0.3** — Multilingual refactor: added the Kannada curriculum, language selection, per-language progress/TTS, and generalized the architecture to two languages. Deployed live on GitHub Pages. This README documents the agentic build and ships the agent screenshots as evidence.
+- **v0.2** — Expanded to 35 Hindi lessons; added the dashboard (quiz history, daily streaks, per-word mastery).
+- **v0.1** — Initial Hindi MVP: flashcards, multiple-choice quiz, searchable glossary, and browser Text-to-Speech.
 
 ## Roadmap
 
