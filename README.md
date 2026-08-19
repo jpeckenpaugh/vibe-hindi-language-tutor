@@ -93,11 +93,11 @@ Each lesson lives in its own JSON file. Hindi lessons live at `lessons/<id>.json
 **This project is a demonstration of agentic "vibe coding."** It was built entirely by three short-lived **DeepSeek V4 Flash** coding agents running in **OpenCode**, each inheriting the shared Git repository from the previous session. The human supplied the goals and direction; the agents performed implementation, content generation, and architectural extension. Session summary screenshots are included in the repo as evidence ([1](agent_01.png), [2](agent_02.png), [3](agent_03.png)).
 
 | Agent | Primary job | Session | Messages | Tokens | Cost |
-| ----- | ----------- | ------- | -------: | -----: | ---: |
-| 1 | Initial HTML/CSS/JS app, first Hindi lessons, Text-to-Speech | ~17 min | 95 | 82,093 | **$0.10** |
-| 2 | Expanded Hindi curriculum (remaining lessons) | ~4 min | 23 | 31,538 | **$0.02** |
-| 3 | Generalized to a multilingual tutor + Kannada curriculum | ~16 min | — | 150,665 | **$0.16** |
-| **Total** | Complete bilingual language-learning web app | ~37 agent-min | — | **264,296** | **$0.28** |
+| ----- | ----------- | ------- |---------:| -----: | ---: |
+| 1 | Initial HTML/CSS/JS app, first Hindi lessons, Text-to-Speech | ~17 min |       95 | 82,093 | **$0.10** |
+| 2 | Expanded Hindi curriculum (remaining lessons) | ~4 min |       23 | 31,538 | **$0.02** |
+| 3 | Generalized to a multilingual tutor + Kannada curriculum | ~16 min |       62 | 150,665 | **$0.16** |
+| **Total** | Complete bilingual language-learning web app | ~37 agent-min |      180 | **264,296** | **$0.28** |
 
 *The sessions overlap in clock time, so wall-clock elapsed time was considerably less than the ~37 agent-minutes. Message counts reflect available data; "—" indicates it wasn't captured.*
 
