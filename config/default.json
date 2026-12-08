@@ -1,0 +1,20 @@
+{
+  "server": {
+    "port": 8181,
+    "host": "0.0.0.0"
+  },
+  "languages": [
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "ttsLocale": "hi-IN",
+      "lessonsPath": "lessons"
+    },
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "ttsLocale": "kn-IN",
+      "lessonsPath": "lessons/kn"
+    }
+  ]
+}
